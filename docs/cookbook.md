@@ -100,7 +100,7 @@ return {
 }
 ```
 
-When you don't need Hold and Toggle, `NI.input.down("V", fn, { label = "Zoom" })` is simpler, and shows on Automation > Keys.
+When you don't need Hold and Toggle, `NI.input.down("V", fn, { label = "Zoom" })` is simpler, and shows on Binds > Keys.
 
 ## Coins: marked, counted and collected
 

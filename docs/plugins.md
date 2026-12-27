@@ -179,7 +179,7 @@ Commands = {
 
 ## Events
 
-Events show up on Automation > Events, so people can run commands when your plugin says something happened.
+Events show up on Binds > Events, so people can run commands when your plugin says something happened.
 
 ```lua
 Events = {
@@ -272,7 +272,7 @@ Keys go by name (`"F"`, `"space"`, `"ctrl"`, `"mouse2"`, `"mouse4"`, `"wheelup"`
 
 | Call | What it does |
 |---|---|
-| `NI.input.down(key, fn[, { label = "Zoom" }])` | `fn()` when it is pressed. With a label it shows on Automation > Keys and in `keylist`. It still works in games that block keys, and waits only while you type in a visible box |
+| `NI.input.down(key, fn[, { label = "Zoom" }])` | `fn()` when it is pressed. With a label it shows on Binds > Keys and in `keylist`. It still works in games that block keys, and waits only while you type in a visible box |
 | `NI.input.up(key, fn)` | When it is let go |
 | `NI.input.combo("ctrl+shift+K", fn[, { label }])` | The last one pressed while the others are down. `down` takes combinations too |
 | `NI.input.double(key, fn[, within])` | Pressed twice within 0.3 seconds, or `within` |
@@ -580,7 +580,7 @@ Nothing makes a hook impossible to find. A game that looks hard enough can still
 | `NI.espstyle(who, opts)` | How the ESP shows one player or NPC: `hide = true`, `parts = { "name", "box" }`, `colour`, `look`, `fill`, `walllook`, `wallfill`, `wallcolour`. `h.set(opts)` changes it |
 | `NI.espobject(inst, opts)` | Puts a part or model on the ESP. `opts = { name, color, chams = false, distance = false, range = studs }` |
 | `NI.shader(name, values)` | Adds a look to the World page's shaders. See below |
-| `NI.world()` | What the World page has on: `{ world, fullbright, shaders, preset, sky, skypreset, potato, crosshair, weather, map }`; `weather` is its kind or false |
+| `NI.world()` | What the World page has on: `{ world, fullbright, shaders, preset, sky, skypreset, potato, crosshair }` |
 
 `NI.shader` takes any of these keys:
 
@@ -688,7 +688,7 @@ end }
 |---|---|
 | `title`, `size` | Its title (also how its place is kept) and first size |
 | `build` | `function(ui)`: fills it, with the kit below |
-| `key` | A key that opens and closes it, listed on Automation > Keys |
+| `key` | A key that opens and closes it, listed on Binds > Keys |
 | `mouse` | `true` frees the mouse while it's open |
 | `open` | `false` starts it closed |
 | `changed` | `function(open)` |

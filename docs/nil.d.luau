@@ -302,7 +302,7 @@ export type Nil = {
 
 	-- keys and the mouse
 	input: {
-		--- With { label = "Zoom" } it shows on Automation > Keys
+		--- With { label = "Zoom" } it shows on Binds > Keys
 		down: (key: string | EnumItem, fn: () -> (), opts: { label: string? }?) -> NilHandle,
 		up: (key: string | EnumItem, fn: () -> ()) -> NilHandle,
 		--- "ctrl+shift+K": the last one pressed while the others are down

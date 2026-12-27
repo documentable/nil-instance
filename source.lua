@@ -419,7 +419,7 @@ do
 		end)
 	end
 end
-NI_LOADMAP('1:iy/01-start.lua:1;16:nil/loader.lua:1;425:nil/fonts.lua:1;488:iy/02-services.lua:1;596:nil/icons.lua:1;612:iy/03-gui-instances.lua:1;698:iy/06-helpers.lua:1;863:iy/07-event-editor.lua:1;993:iy/09-defaults.lua:1;1055:nil/save-file.lua:1;1069:iy/10-saves.lua:1;1233:nil/safe.lua:1;1685:nil/paint.lua:1;1784:nil/kit.lua:1;4755:iy/11-notify-logs.lua:1;4992:iy/12-command-list.lua:1;5475:iy/13-command-system.lua:1;5900:iy/14-player-select.lua:1;6142:nil/who.lua:1;6365:iy/15-exec.lua:1;6412:nil/lists.lua:1;6545:iy/16-binds.lua:1;6679:nil/keys.lua:1;7158:nil/complete.lua:1;7592:nil/hud.lua:1;7812:nil/menu.lua:1;9533:nil/vis.lua:1;9957:nil/frames.lua:1;10083:nil/esp.lua:1;16949:iy/17-clicktp.lua:1;17004:iy/18-teleport.lua:1;17013:iy/19-commands-a.lua:1;17541:nil/builtins.lua:1;17826:nil/extras.lua:1;18252:nil/pages.lua:1;18869:nil/marks.lua:1;19042:nil/hooks.lua:1;19849:nil/target.lua:1;20203:nil/path.lua:1;26406:nil/draw.lua:1;27208:nil/find.lua:1;27326:nil/plugenv.lua:1;27682:nil/plugmore.lua:1;28518:nil/plughooks.lua:1;28996:nil/plugreach.lua:1;29687:nil/plugself.lua:1;30151:nil/plugscreen.lua:1;30572:nil/plugwrite.lua:1;30984:nil/pluginapi.lua:1;34819:nil/plugtypes.lua:1;35528:iy/20-commands-b.lua:1;36284:iy/21-commands-c.lua:1;37222:iy/22-commands-d.lua:1;38578:nil/travel.lua:1;38962:nil/spectate.lua:1;39182:nil/macrolang.lua:1;40666:nil/macrohelp.lua:1;41080:nil/macro.lua:1;44129:nil/macropanel.lua:1;44253:nil/modules.lua:1;44691:nil/ui.lua:1;45318:nil/onscreen.lua:1;45556:nil/theme.lua:1;45650:nil/settings.lua:1;46163:nil/weather.lua:1;46532:nil/mapcolor.lua:1;46705:nil/world.lua:1;49167:nil/general.lua:1;49652:nil/waypoints.lua:1;49907:nil/home.lua:1;50116:nil/commands.lua:1;50406:nil/players.lua:1;50716:nil/binds.lua:1;51028:nil/shortcuts.lua:1;51225:nil/record.lua:1;51602:nil/automation.lua:1;52082:nil/explorer.lua:1;52085:explorer/core.lua:1;52555:explorer/search.lua:1;52885:explorer/tree.lua:1;53311:explorer/props.lua:1;53786:explorer/view.lua:1;53912:explorer/code.lua:1;54312:explorer/assets.lua:1;54558:explorer/remotedata.lua:1;55084:explorer/remotes.lua:1;56276:explorer/tools.lua:1;56822:nil/explorer.lua:3;56949:nil/logs.lua:1;57151:nil/protection.lua:1;57765:nil/help.lua:1;57829:nil/kill.lua:1;57933:nil/version.lua:1;57959:iy/23-startup.lua:1;58132:nil/seal.lua:1;58408:nil/seal.lua:3;58531:nil/seal.lua:4')
+NI_LOADMAP('1:iy/01-start.lua:1;16:nil/loader.lua:1;425:nil/fonts.lua:1;488:iy/02-services.lua:1;596:nil/icons.lua:1;612:iy/03-gui-instances.lua:1;698:iy/06-helpers.lua:1;863:iy/07-event-editor.lua:1;993:iy/09-defaults.lua:1;1055:nil/save-file.lua:1;1069:iy/10-saves.lua:1;1233:nil/safe.lua:1;1685:nil/paint.lua:1;1784:nil/kit.lua:1;4758:iy/11-notify-logs.lua:1;4995:iy/12-command-list.lua:1;5472:iy/13-command-system.lua:1;5897:iy/14-player-select.lua:1;6139:nil/who.lua:1;6362:iy/15-exec.lua:1;6409:nil/lists.lua:1;6542:iy/16-binds.lua:1;6676:nil/keys.lua:1;7155:nil/complete.lua:1;7577:nil/hud.lua:1;7797:nil/menu.lua:1;9520:nil/vis.lua:1;9944:nil/frames.lua:1;10070:nil/esp.lua:1;16924:iy/17-clicktp.lua:1;16979:iy/18-teleport.lua:1;16988:iy/19-commands-a.lua:1;17516:nil/builtins.lua:1;17801:nil/extras.lua:1;18227:nil/pages.lua:1;18844:nil/marks.lua:1;19017:nil/hooks.lua:1;19824:nil/target.lua:1;20178:nil/path.lua:1;26381:nil/draw.lua:1;27183:nil/find.lua:1;27301:nil/plugenv.lua:1;27657:nil/plugmore.lua:1;28493:nil/plughooks.lua:1;28971:nil/plugreach.lua:1;29662:nil/plugself.lua:1;30126:nil/plugscreen.lua:1;30547:nil/plugwrite.lua:1;30959:nil/pluginapi.lua:1;34794:nil/plugtypes.lua:1;35503:iy/20-commands-b.lua:1;36259:iy/21-commands-c.lua:1;37197:iy/22-commands-d.lua:1;38553:nil/travel.lua:1;38937:nil/spectate.lua:1;39157:nil/macrolang.lua:1;40641:nil/macrohelp.lua:1;41055:nil/macro.lua:1;44104:nil/macropanel.lua:1;44228:nil/modules.lua:1;44666:nil/ui.lua:1;45293:nil/onscreen.lua:1;45531:nil/theme.lua:1;45625:nil/settings.lua:1;46138:nil/stars.lua:1;46261:nil/world.lua:1;48598:nil/general.lua:1;49083:nil/waypoints.lua:1;49338:nil/home.lua:1;49543:nil/commands.lua:1;49833:nil/players.lua:1;50143:nil/binds.lua:1;50455:nil/shortcuts.lua:1;50652:nil/record.lua:1;51029:nil/automation.lua:1;51509:nil/explorer.lua:1;51512:explorer/core.lua:1;51982:explorer/search.lua:1;52312:explorer/tree.lua:1;52738:explorer/props.lua:1;53213:explorer/view.lua:1;53339:explorer/code.lua:1;53739:explorer/assets.lua:1;53985:explorer/remotedata.lua:1;54511:explorer/remotes.lua:1;55703:explorer/tools.lua:1;56249:nil/explorer.lua:3;56376:nil/logs.lua:1;56578:nil/protection.lua:1;57192:nil/help.lua:1;57256:nil/kill.lua:1;57360:nil/version.lua:1;57386:iy/23-startup.lua:1;57559:nil/seal.lua:1;57834:nil/seal.lua:3;57957:nil/seal.lua:4')
 local __ni_ok = xpcall(function(...)
 NI_STAGE("nil/fonts")
 function NI_LOADFONT(name, url, ext, fallback, size, sum)
@@ -1262,7 +1262,7 @@ do
 		agecheck copyanimationid copyposition credits viewbackpack logs chatlogs joinlogs chatlogswebhook
 		clickfor unclickfor clicktype hovername unhovername findfriendgroups removecmd debug
 		arraylist arraylistset keyhud targetcard panic panickey macro unmacro macros stopmacro record unrecord watermark watermarkset cursorring
-		notifyset mutenotify unmutenotify gamebinds crosshair uncrosshair crosshairset weather unweather weatherset
+		notifyset mutenotify unmutenotify gamebinds crosshair uncrosshair crosshairset
 		staffalert unstaffalert staffset rolewatch rolewatchstop rolewatchleave jointoasts keylist
 		welcome killnil reloadnil protection anticheat acscan explorer
 	]])
@@ -2878,6 +2878,9 @@ do
 				over = false
 			end))
 			local function stop()
+				if #conns == 0 then
+					return
+				end
 				for _, off in ipairs(conns) do
 					off()
 				end
@@ -5243,7 +5246,7 @@ CMDs[#CMDs + 1] = {NAME = 'partesp [name]', DESC = "Chams on every part or model
 CMDs[#CMDs + 1] = {NAME = 'unpartesp / nopartesp [name]', DESC = 'Stops partesp for that name, or for all of them'}
 CMDs[#CMDs + 1] = {NAME = 'teamcheck / teammode [auto/roblox/off]', DESC = "How the whole script tells teammates (ESP, allies and enemies, plugins). auto: the game's own team tag, then Roblox teams when they split the server, then team folders; roblox: Roblox teams only; off: nobody is a teammate. Nothing after it shows the current one"}
 CMDs[#CMDs + 1] = {GROUP = 'Camera'}
-CMDs[#CMDs + 1] = {NAME = 'view / spectate [player or npc]', DESC = 'Watch a player or an NPC, with a bar that says how they are doing. Left and Right (Automation > Keys) go to the one before and the next. Alone: the nearest, or off'}
+CMDs[#CMDs + 1] = {NAME = 'view / spectate [player or npc]', DESC = 'Watch a player or an NPC, with a bar that says how they are doing. Left and Right (Binds > Keys) go to the one before and the next. Alone: the nearest, or off'}
 CMDs[#CMDs + 1] = {NAME = 'unview / unspectate', DESC = 'Stops watching: the camera goes back to you'}
 CMDs[#CMDs + 1] = {NAME = 'freecam / fcam / fc [where]', DESC = 'Move the camera freely, from a player, waypoint or X Y Z if you say one; again turns it off. freecam speed 2 is twice as fast'}
 CMDs[#CMDs + 1] = {NAME = 'unfreecam / unfc', DESC = 'Stops freecam'}
@@ -5280,15 +5283,9 @@ CMDs[#CMDs + 1] = {NAME = 'deletelighting / dlighting', DESC = "Removes the game
 CMDs[#CMDs + 1] = {NAME = 'world [on/off]', DESC = 'Opens the World page; on/off turns its lighting settings on or off'}
 CMDs[#CMDs + 1] = {NAME = 'unworld', DESC = "Turns World's lighting off: the game's own lighting comes back"}
 CMDs[#CMDs + 1] = {NAME = 'worldset [setting] [value]', DESC = 'Changes World: brightness, time, cycle, exposure, ambient, outdoorambient, shadows, fog, fogstart, fogend, fogcolor, stars, sunmoon, sky, clouds, fullbright, potato. game leaves one as the game has it; list, reset'}
-CMDs[#CMDs + 1] = {NAME = 'sky [look/id/on/off]', DESC = 'Sky shaders: a skybox and the light that goes with it. clear, sunset, dusk, moonlit, starry, aurora, lunar, space, galaxy, nebula, blaze, crimson, vapor, or your own image id (or six: bk dn ft lf rt up). In Lighting, so the game can see it'}
+CMDs[#CMDs + 1] = {NAME = 'sky [look/id/on/off]', DESC = 'Sky shaders: a skybox and the light that goes with it. clear, sunset, dusk, moonlit, starry, lunar, space, galaxy, nebula, blaze, crimson, vapor, or your own image id (or six: bk dn ft lf rt up). In Lighting, so the game can see it'}
 CMDs[#CMDs + 1] = {NAME = 'unsky / nosky', DESC = "Turns the sky shader off: the game's own sky comes back"}
-CMDs[#CMDs + 1] = {NAME = 'skyset [setting] [value]', DESC = 'Changes the sky: preset, custom (your image ids, or none), spin (degrees a second), light (its time, ambient and air), stars, sunsize, moonsize, clouds, cloudcolor (game follows the look), drift, smooth, aurora, auroracolor, shooting; list, reset'}
-CMDs[#CMDs + 1] = {NAME = 'weather [kind/on/off]', DESC = 'Weather on your screen only: rain, snow, leaves, fireflies or dust. It stops under a roof'}
-CMDs[#CMDs + 1] = {NAME = 'unweather', DESC = 'Stops the weather'}
-CMDs[#CMDs + 1] = {NAME = 'weatherset [setting] [value]', DESC = 'Changes the weather: kind, amount, speed, wind, size, color (natural/accent/global/hex); list, reset'}
-CMDs[#CMDs + 1] = {NAME = 'mapcolors [on/off/colour]', DESC = "The map darker, tinted, or each material in its own colour. Changes the game's own parts on your side, so its scripts could notice"}
-CMDs[#CMDs + 1] = {NAME = 'unmapcolors', DESC = "Puts the map's own colours back"}
-CMDs[#CMDs + 1] = {NAME = 'mapset [setting] [value]', DESC = 'Changes the map colours: darken, tint, strength, and a colour for grass, wood, stone, metal, glass and plastic (game leaves one as it is); list, reset'}
+CMDs[#CMDs + 1] = {NAME = 'skyset [setting] [value]', DESC = 'Changes the sky: preset, custom (your image ids, or none), spin (degrees a second), light (its time, ambient and air), stars, sunsize, moonsize, clouds, cloudcolor (game follows the look), drift, smooth, shooting; list, reset'}
 CMDs[#CMDs + 1] = {NAME = 'keepworld [on/off]', DESC = 'Keeps the World page for this game only, or goes back to the setup you use everywhere'}
 CMDs[#CMDs + 1] = {NAME = 'shader [preset/on/off]', DESC = "Shaders on or off, or a look: realistic, vivid, dreamy, clear, and plugins' own. They work every frame like a shader pack (the eye adapts, autofocus, motion blur, sun glare). Effects in Lighting the game can see; vignette, flare and grain are on your screen only"}
 CMDs[#CMDs + 1] = {NAME = 'unshader / noshader', DESC = 'Turns the shaders off'}
@@ -5425,8 +5422,8 @@ CMDs[#CMDs + 1] = {NAME = 'instantproximityprompts / instantpp', DESC = 'Prompts
 CMDs[#CMDs + 1] = {NAME = 'uninstantproximityprompts / uninstantpp', DESC = 'Prompts need holding again'}
 CMDs[#CMDs + 1] = {NAME = 'disableproximityprompts / disablepp', DESC = 'Turns off every prompt'}
 CMDs[#CMDs + 1] = {NAME = 'enableproximityprompts / enablepp', DESC = 'Turns prompts back on'}
-CMDs[#CMDs + 1] = {NAME = 'clickteleport', DESC = 'Click to teleport; pick its key on Automation > Keys'}
-CMDs[#CMDs + 1] = {NAME = 'clickdelete', DESC = 'Click to delete parts; pick its key on Automation > Keys'}
+CMDs[#CMDs + 1] = {NAME = 'clickteleport', DESC = 'Click to teleport; pick its key on Binds > Keys'}
+CMDs[#CMDs + 1] = {NAME = 'clickdelete', DESC = 'Click to delete parts; pick its key on Binds > Keys'}
 CMDs[#CMDs + 1] = {NAME = 'clickfor', DESC = 'Click a player to run the click type on them'}
 CMDs[#CMDs + 1] = {NAME = 'unclickfor', DESC = 'Stops clickfor'}
 CMDs[#CMDs + 1] = {NAME = 'clicktype [type]', DESC = 'Sets what clickfor does'}
@@ -7354,18 +7351,6 @@ do
 		skyset = function(i, args)
 			return words(NI_WORLDCOMPLETE and NI_WORLDCOMPLETE("sky", i, args) or {})
 		end,
-		weatherset = function(i, args)
-			return words(NI_WORLDCOMPLETE and NI_WORLDCOMPLETE("weather", i, args) or {})
-		end,
-		mapset = function(i, args)
-			return words(NI_WORLDCOMPLETE and NI_WORLDCOMPLETE("map", i, args) or {})
-		end,
-		weather = function(i)
-			return i == 1 and words({ "on", "off", "rain", "snow", "leaves", "fireflies", "dust" }) or nil
-		end,
-		mapcolors = function(i)
-			return i == 1 and words({ "on", "off", "accent" }) or nil
-		end,
 		keepworld = function(i)
 			return i == 1 and words({ "on", "off" }) or nil
 		end,
@@ -7849,7 +7834,7 @@ NI_STAGE("nil/menu")
 		playerlist = { "players" }, waypoints = { "automation", "waypoints" }, aliases = { "commands", "aliases" },
 		macros = { "automation", "macros" }, recorder = { "automation", "recorder" }, pathfinding = { "automation", "path" }, walking = { "automation", "path" },
 		autorun = { "automation", "autorun" }, history = { "commands", "history" }, shortcuts = { "automation", "waypoints" },
-		binds = { "automation", "keys" }, keybinds = { "automation", "keys" }, events = { "automation", "events" }, theme = { "settings", "theme" },
+		keybinds = { "binds", "keys" }, events = { "binds", "events" }, theme = { "settings", "theme" },
 		help = { "logs", "help" }, reference = { "logs", "help" }, chatlogs = { "logs", "chat" }, joinlogs = { "logs", "joins" }, favourites = { "home", "favourites" }, favorites = { "home", "favourites" },
 	}
 	local pages, byId = {}, {}
@@ -7867,6 +7852,8 @@ NI_STAGE("nil/menu")
 				return b[1], b[2]
 			end
 			return a[1], tabId or a[2]
+		elseif id == "automation" and (tabId == "keys" or tabId == "events") then
+			return "binds", tabId
 		end
 		return id, tabId
 	end
@@ -9122,7 +9109,7 @@ NI_STAGE("nil/menu")
 		local page = def.into and byId[def.into] or { def = def, tabs = {} }
 		for _, t in ipairs(def.tabs or { { id = def.id, title = def.title, build = def.build, order = def.order } }) do
 			t.raw, t.index = t.raw or def.raw, t.index or def.index
-			table.insert(page.tabs, { def = t, page = page, at = def.into and t.order or #page.tabs + 1 })
+			table.insert(page.tabs, { def = t, page = page, at = t.order or #page.tabs + 1 })
 		end
 		if def.into then
 			table.sort(page.tabs, function(a, b)
@@ -16556,18 +16543,6 @@ ESPenabled = false
 			end)
 			p:box("ESP", "left", function(ui)
 				espToggles(p, ui)
-				ui:choice("Start from", { "Simple", "Normal", "Everything", "Only chams" }, nil, function(v)
-					local undo = QS.setup(v)
-					p.sync()
-					NI_TOASTNEXT = { duration = 10, buttons = { { "Undo", function()
-						undo()
-						p.sync()
-					end } } }
-					notify("ESP", "Everyone gets: " .. v:lower())
-					NI_TOASTNEXT = nil
-				end, { search = false, format = function(v)
-					return v or "Pick one"
-				end }):tooltip("Which parts everyone gets. Colours, looks and distances stay as they are")
 			end)
 			p:box("What they get", "left", function(ui)
 				local own
@@ -35170,7 +35145,7 @@ export type Nil = {
 
 	-- keys and the mouse
 	input: {
-		--- With { label = "Zoom" } it shows on Automation > Keys
+		--- With { label = "Zoom" } it shows on Binds > Keys
 		down: (key: string | EnumItem, fn: () -> (), opts: { label: string? }?) -> NilHandle,
 		up: (key: string | EnumItem, fn: () -> ()) -> NilHandle,
 		--- "ctrl+shift+K": the last one pressed while the others are down
@@ -44627,7 +44602,7 @@ do
 	end)
 
 	NI_SAVE.panicKey = type(NI_SAVE.panicKey) == "string" and NI_SAVE.panicKey or "End"
-	local EXTRA_OFF = { "noesp", "unview", "breakloops", "untpfly", "unworld", "unshader", "unsky", "uncrosshair", "unweather", "unmapcolors",
+	local EXTRA_OFF = { "noesp", "unview", "breakloops", "untpfly", "unworld", "unshader", "unsky", "uncrosshair",
 		"unhandlekill", "unclimb", "unstareat", "unloopbring", "unwalltp", "unflyjump", "unreach", "unhitbox" }
 	function NI_PANIC(quiet)
 		if not quiet and NI_HIDDEN() then
@@ -44689,7 +44664,7 @@ end
 NI_STAGE("nil/ui")
 if not NI_SKIPSTAGE("nil/ui") then
 do
-	NI_VERSION = "0.25.2"
+	NI_VERSION = "0.25.3"
 	local LP = Players.LocalPlayer
 	local INT_MAX = 2147483647
 	local function save()
@@ -46158,25 +46133,12 @@ do
 	})
 end
 end
-NI_STAGE("nil/weather")
-if not NI_SKIPSTAGE("nil/weather") then
-NI_WEATHER = { kinds = { "rain", "snow", "leaves", "fireflies", "dust" } }
+NI_STAGE("nil/stars")
+if not NI_SKIPSTAGE("nil/stars") then
 do
-	local KINDS = {
-		rain = { n = 320, wide = 26, high = 18, fall = 58, wander = 0, size = 0.035, streak = 0.03, colors = { "bcd2e6" }, solid = 0.5, wind = 26 },
-		snow = { n = 260, wide = 22, high = 14, fall = 5, wander = 1.4, size = 0.16, round = true, colors = { "ffffff", "eef4ff" }, solid = 0.85, wind = 9 },
-		leaves = { n = 60, wide = 22, high = 12, fall = 3.2, wander = 2.4, size = 0.5, leaf = true, colors = { "c9762b", "b5532a", "d9a23c", "8f9a3a" }, solid = 0.95, wind = 11 },
-		fireflies = { n = 70, wide = 22, high = 7, fall = 0, wander = 1.6, size = 0.12, round = true, glow = true, colors = { "e2ff8a", "c8ff70" }, solid = 1, wind = 0 },
-		dust = { n = 150, wide = 16, high = 9, fall = -0.12, wander = 0.7, size = 0.045, round = true, colors = { "fff1d0", "ffffff" }, solid = 0.55, wind = 2 },
-	}
-	local LESS = { [0] = 1, 0.7, 0.45, 0.2, 0 }
-	local COLS, ROWS, FAR = 8, 5, 400
 	local LP = Players.LocalPlayer
-	local cfg, live, colorOf = nil, nil, nil
-	local gui, pieces, kindNow, shownN = nil, {}, nil, 0
-	local open, openTo, roofAt, cell, depth = 0, 0, 0, 0, {}
-	local params = nil
-	local conn = nil
+	local FADE = NumberSequence.new({ NumberSequenceKeypoint.new(0, 0), NumberSequenceKeypoint.new(0.12, 0.25), NumberSequenceKeypoint.new(1, 1) })
+	local amount, gui, params, conn = 0, nil, nil, nil
 
 	local function screen()
 		if not gui then
@@ -46197,17 +46159,12 @@ do
 		end
 		return gui
 	end
-	local function frame(parent, round)
+	local function frame(parent)
 		local f = Instance.new("Frame")
 		f.Name = randomString()
 		f.BorderSizePixel = 0
 		f.AnchorPoint = Vector2.new(0.5, 0.5)
 		f.Visible = false
-		if round then
-			local c = Instance.new("UICorner")
-			c.CornerRadius = UDim.new(0.5, 0)
-			c.Parent = f
-		end
 		f.Parent = parent
 		return f
 	end
@@ -46221,207 +46178,6 @@ do
 		return workspace:Raycast(origin, dir, params)
 	end
 
-	local function clear()
-		for _, p in ipairs(pieces) do
-			p.f:Destroy()
-		end
-		table.clear(pieces)
-		kindNow, shownN = nil, 0
-	end
-	local function paint()
-		local K = KINDS[cfg.kind]
-		for _, p in ipairs(pieces) do
-			local c = cfg.color ~= "natural" and colorOf(cfg.color, Color3.new(1, 1, 1)) or Color3.fromHex(K.colors[p.pick])
-			p.f.BackgroundColor3 = c
-			if p.halo then
-				p.halo.BackgroundColor3 = c
-			end
-		end
-	end
-	local function fill()
-		local K = KINDS[cfg.kind]
-		if kindNow ~= cfg.kind then
-			clear()
-			kindNow = cfg.kind
-		end
-		local want = math.floor(K.n * math.clamp(cfg.amount, 0, 1) + 0.5)
-		while #pieces > want do
-			table.remove(pieces).f:Destroy()
-		end
-		local R = math.random
-		while #pieces < want do
-			local p = {
-				x = (R() * 2 - 1) * K.wide, y = (R() * 2 - 1) * K.high, z = (R() * 2 - 1) * K.wide,
-				a = R() * 6.28, s = 0.7 + R() * 0.6, big = 0.7 + R() * 0.6, pick = R(#K.colors),
-				f = frame(screen(), K.round or K.leaf),
-			}
-			if K.glow then
-				p.halo = frame(p.f, true)
-				p.halo.Position, p.halo.Size = UDim2.fromScale(0.5, 0.5), UDim2.fromScale(3.6, 3.6)
-				p.halo.Visible = true
-			end
-			table.insert(pieces, p)
-		end
-		paint()
-	end
-	local function weatherStep(dt, now, cam)
-		local K, n = KINDS[cfg.kind], 0
-		local cf, vs = cam.CFrame, cam.ViewportSize
-		local pos, look, right, up = cf.Position, cf.LookVector, cf.RightVector, cf.UpVector
-		local f = vs.Y / 2 / math.tan(math.rad(cam.FieldOfView) / 2)
-		if now >= roofAt then
-			roofAt = now + 0.2
-			local free = 0
-			for i = 0, 4 do
-				local side = i == 0 and Vector3.zero or Vector3.new(math.cos(i * 1.571) * 5, 0, math.sin(i * 1.571) * 5)
-				if not ray(pos, Vector3.new(0, 120, 0) + side) then
-					free += 1
-				end
-			end
-			openTo = free >= 3 and 1 or 0
-		end
-		open += math.clamp(openTo - open, -dt * 2.5, dt * 2.5)
-		for _ = 1, 4 do
-			cell = cell % (COLS * ROWS) + 1
-			local cx, cy = (cell - 1) % COLS, math.floor((cell - 1) / COLS)
-			local dir = look + right * (((cx + 0.5) / COLS - 0.5) * vs.X / f) - up * (((cy + 0.5) / ROWS - 0.5) * vs.Y / f)
-			local hit = ray(pos, dir * 60)
-			depth[cell] = hit and (hit.Position - pos):Dot(look) + 0.5 or FAR
-		end
-		if open > 0 then
-			n = math.floor(#pieces * LESS[NI_FRAMES.hold()])
-			NI_FRAMES.busy()
-		end
-		local speed, wind = cfg.speed, cfg.wind * K.wind
-		local vx, vy, vz = wind * 0.8, -K.fall * speed, wind * 0.6
-		local W2, H2 = K.wide * 2, K.high * 2
-		local px, py, pz = pos.X, pos.Y, pos.Z
-		local ax, ay, az = px + look.X * K.wide * 0.7, py + look.Y * K.high * 0.5, pz + look.Z * K.wide * 0.7
-		local far = K.wide * 1.5
-		local rx, ry, rz, ux, uy, uz, lx, ly, lz = right.X, right.Y, right.Z, up.X, up.Y, up.Z, look.X, look.Y, look.Z
-		local solid = K.solid * open
-		for i = 1, math.max(n, shownN) do
-			local p = pieces[i]
-			if not p then
-				break
-			end
-			local show = false
-			if i <= n then
-				local a = p.a + now * p.s
-				p.x += (vx * p.s + math.sin(a * 1.3) * K.wander) * dt
-				p.y += (vy * p.s + (K.fall <= 0 and math.sin(a * 0.9) * K.wander * 0.6 or 0)) * dt
-				p.z += (vz * p.s + math.cos(a) * K.wander) * dt
-				local x = (p.x - ax + K.wide) % W2 - K.wide + ax - px
-				local y = (p.y - ay + K.high) % H2 - K.high + ay - py
-				local z = (p.z - az + K.wide) % W2 - K.wide + az - pz
-				local d = x * lx + y * ly + z * lz
-				if d > 1.2 then
-					local k = f / d
-					local sx, sy = vs.X / 2 + (x * rx + y * ry + z * rz) * k, vs.Y / 2 - (x * ux + y * uy + z * uz) * k
-					if sx > -40 and sx < vs.X + 40 and sy > -40 and sy < vs.Y + 40 then
-						local wall = depth[math.clamp(math.floor(sy / vs.Y * ROWS), 0, ROWS - 1) * COLS + math.clamp(math.floor(sx / vs.X * COLS), 0, COLS - 1) + 1]
-						show = not wall or d < wall
-					end
-					if show then
-						local alpha = solid * math.min((d - 1.2) / 3, 1) * math.clamp((far - d) / (far * 0.35), 0, 1)
-						local o = p.f
-						local size = K.size * p.big * cfg.size * k
-						if K.streak then
-							local tx, ty, tz = x - vx * p.s * K.streak, y - vy * p.s * K.streak, z - vz * p.s * K.streak
-							local td = math.max(tx * lx + ty * ly + tz * lz, 0.5)
-							local ex, ey = vs.X / 2 + (tx * rx + ty * ry + tz * rz) * f / td, vs.Y / 2 - (tx * ux + ty * uy + tz * uz) * f / td
-							local dx, dy = ex - sx, ey - sy
-							o.Position = UDim2.fromOffset((sx + ex) / 2, (sy + ey) / 2)
-							o.Size = UDim2.fromOffset(math.clamp(math.sqrt(dx * dx + dy * dy), 2, 260), math.clamp(size, 1, 3))
-							o.Rotation = math.deg(math.atan2(dy, dx))
-						else
-							size = math.clamp(size, 1.5, 34)
-							o.Position = UDim2.fromOffset(sx, sy)
-							if K.leaf then
-								o.Size = UDim2.fromOffset(size, math.max(size * 0.5 * math.abs(math.cos(a * 1.7)), 1))
-								o.Rotation = math.deg(a) % 360
-							else
-								o.Size = UDim2.fromOffset(size, size)
-							end
-						end
-						if K.glow then
-							alpha *= math.max(math.sin(a * 1.9), 0) ^ 0.6
-							p.halo.BackgroundTransparency = 1 - alpha * 0.16
-						end
-						o.BackgroundTransparency = 1 - alpha
-					end
-				end
-			end
-			if p.on ~= show then
-				p.on = show
-				p.f.Visible = show
-			end
-		end
-		shownN = n
-	end
-
-	local CURTAINS, AWAY = 14, 2600
-	local curtains, auroraAt = nil, 0
-	local function key(list, make)
-		local out = {}
-		for i, p in ipairs(list) do
-			out[i] = make(p[1], p[2])
-		end
-		return out
-	end
-	local function auroraOff()
-		for _, c in ipairs(curtains or {}) do
-			c.gui:Destroy()
-		end
-		curtains = nil
-	end
-	local function auroraPaint()
-		local own = live.auroracolor ~= "natural" and colorOf(live.auroracolor, Color3.new(1, 1, 1)) or nil
-		for i, c in ipairs(curtains) do
-			local low = own or Color3.fromHSV(0.40 + 0.05 * math.sin(i * 0.9), 0.62, 1)
-			local top = own and own:Lerp(Color3.new(1, 1, 1), 0.25) or Color3.fromHSV(0.74 + 0.05 * math.sin(i * 1.7), 0.6, 0.9)
-			c.color.Color = ColorSequence.new(key({ { 0, top }, { 0.55, low:Lerp(top, 0.35) }, { 1, low } }, ColorSequenceKeypoint.new))
-		end
-	end
-	local function auroraStep(now, cam)
-		local terrain = workspace.Terrain
-		if not curtains then
-			curtains = {}
-			for i = 1, CURTAINS do
-				local b = Instance.new("BillboardGui")
-				b.Name = randomString()
-				b.ResetOnSpawn, b.AlwaysOnTop, b.LightInfluence, b.Active = false, false, 0, false
-				b.Adornee = terrain
-				local g = Instance.new("CanvasGroup")
-				g.Name = randomString()
-				g.Size, g.BackgroundTransparency, g.BorderSizePixel = UDim2.fromScale(1, 1), 1, 0
-				local side = Instance.new("UIGradient")
-				side.Transparency = NumberSequence.new(key({ { 0, 1 }, { 0.5, 0 }, { 1, 1 } }, NumberSequenceKeypoint.new))
-				side.Parent = g
-				local f = Instance.new("Frame")
-				f.Name = randomString()
-				f.Size, f.BorderSizePixel, f.BackgroundColor3 = UDim2.fromScale(1, 1), 0, Color3.new(1, 1, 1)
-				local color = Instance.new("UIGradient")
-				color.Rotation = 90
-				color.Transparency = NumberSequence.new(key({ { 0, 1 }, { 0.45, 0.72 }, { 0.85, 0.25 }, { 0.94, 0.45 }, { 1, 1 } }, NumberSequenceKeypoint.new))
-				color.Parent = f
-				f.Parent = g
-				g.Parent = b
-				NI_HOME(b)
-				curtains[i] = { gui = b, group = g, color = color }
-			end
-			auroraPaint()
-		end
-		local at, home = cam.CFrame.Position, terrain.CFrame.Position
-		for i, c in ipairs(curtains) do
-			local a = -1.05 + (i - 1) / (CURTAINS - 1) * 2.1 + 0.05 * math.sin(now * 0.13 + i * 0.8)
-			local high = 900 + 130 * math.sin(now * 0.09 + i * 0.6)
-			c.gui.StudsOffsetWorldSpace = at - home + Vector3.new(math.sin(a) * AWAY, high, -math.cos(a) * AWAY)
-			c.gui.Size = UDim2.fromScale(560, 900 + 220 * math.sin(now * 0.17 + i * 1.1))
-			c.group.GroupTransparency = math.clamp(0.42 + 0.3 * math.sin(now * 0.31 + i * 1.37) * math.sin(now * 0.12 + i * 0.4), 0.1, 0.9)
-		end
-	end
-
 	local stars, nextStar = {}, 0
 	local function starsOff()
 		for _, s in ipairs(stars) do
@@ -46430,8 +46186,8 @@ do
 		table.clear(stars)
 	end
 	local function starStep(dt, now, cam)
-		if live.shooting > 0 and now >= nextStar then
-			local every = 14 * (1 - live.shooting) + 1
+		if amount > 0 and now >= nextStar then
+			local every = 14 * (1 - amount) + 1
 			local first = nextStar == 0
 			nextStar = now + every * (0.5 + math.random())
 			local yaw = math.atan2(cam.CFrame.LookVector.X, cam.CFrame.LookVector.Z) + (math.random() - 0.5) * 1.6
@@ -46444,7 +46200,7 @@ do
 				local f = frame(screen())
 				f.BackgroundColor3 = Color3.new(1, 1, 1)
 				local g = Instance.new("UIGradient")
-				g.Transparency = NumberSequence.new(key({ { 0, 0 }, { 0.12, 0.25 }, { 1, 1 } }, NumberSequenceKeypoint.new))
+				g.Transparency = FADE
 				g.Parent = f
 				table.insert(stars, { f = f, from = from, to = to, t = 0, long = 0.55 + math.random() * 0.5 })
 			end
@@ -46474,228 +46230,28 @@ do
 		if not cam or NI_AWAY and NI_AWAY() then
 			return
 		end
-		local now = os.clock()
-		if cfg.on then
-			weatherStep(math.min(dt, 0.1), now, cam)
-		end
-		if live.aurora and now >= auroraAt then
-			auroraAt = now + (NI_FRAMES.hold() >= 2 and 0.25 or 0.05)
-			auroraStep(now, cam)
-		end
-		if live.shooting > 0 or #stars > 0 then
-			starStep(dt, now, cam)
-		end
+		starStep(dt, os.clock(), cam)
 	end
-	function NI_WEATHER.sync(weather, living, color)
-		cfg, live, colorOf = weather, living, color
-		if cfg.on then
-			fill()
-		else
-			clear()
-			open = 0
-		end
-		if not live.aurora then
-			auroraOff()
-		elseif curtains then
-			auroraPaint()
-		end
-		if live.shooting <= 0 then
-			starsOff()
-			nextStar = 0
-		end
-		local need = cfg.on or live.aurora or live.shooting > 0
-		if need and not conn then
-			conn = NI_TIE(RunService.RenderStepped:Connect(NI_CC(step)))
-		elseif not need and conn then
-			conn:Disconnect()
-			conn = nil
-			if gui then
-				gui:Destroy()
-				gui = nil
-			end
-		end
-	end
-	if NI_ONKILL then
-		NI_ONKILL(function()
-			clear()
-			starsOff()
-			auroraOff()
-			if gui then
-				gui:Destroy()
-			end
-		end)
-	end
-end
-end
-NI_STAGE("nil/mapcolor")
-if not NI_SKIPSTAGE("nil/mapcolor") then
-NI_MAP = { groups = { "grass", "wood", "stone", "metal", "glass", "plastic" } }
-do
-	local KIND = {}
-	for kind, names in pairs({
-		grass = "Grass LeafyGrass Ground Mud Sand Snow",
-		wood = "Wood WoodPlanks",
-		stone = "Slate Concrete Brick Granite Marble Pebble Cobblestone Rock Basalt Asphalt Pavement Limestone Sandstone CrackedLava Salt Plaster RoofShingles ClayRoofTiles CeramicTiles",
-		metal = "Metal DiamondPlate CorrodedMetal Foil",
-		glass = "Glass Ice Glacier Neon ForceField",
-		plastic = "Plastic SmoothPlastic Fabric Carpet Leather Rubber Cardboard",
-	}) do
-		for name in names:gmatch("%S+") do
-			local ok, m = pcall(function()
-				return Enum.Material[name]
-			end)
-			if ok and m then
-				KIND[m] = kind
-			end
-		end
-	end
-	local BLACK = Color3.new(0, 0, 0)
-	local was, wrote = setmetatable({}, { __mode = "k" }), setmetatable({}, { __mode = "k" })
-	local cfg, colorOf, active, run, conn, land = nil, nil, false, 0, nil, nil
-	local tint, own = nil, {}
-	local function near(a, b)
-		return math.abs(a.R - b.R) < 0.006 and math.abs(a.G - b.G) < 0.006 and math.abs(a.B - b.B) < 0.006
-	end
-	local function towards(c, to, by)
-		local light = 0.3 * c.R + 0.59 * c.G + 0.11 * c.B
-		local k = 0.3 + 0.9 * light
-		return c:Lerp(Color3.new(math.min(to.R * k, 1), math.min(to.G * k, 1), math.min(to.B * k, 1)), by)
-	end
-	local function shade(c, material)
-		local o = own[KIND[material] or "plastic"]
-		if o then
-			c = towards(c, o, cfg.strength)
-		end
-		if tint then
-			c = towards(c, tint, cfg.strength)
-		end
-		return c:Lerp(BLACK, cfg.darken)
-	end
-	local function person(p)
-		local m = p:FindFirstAncestorOfClass("Model")
-		while m and m ~= workspace do
-			if m:FindFirstChildOfClass("Humanoid") or m:FindFirstChildOfClass("AnimationController") then
-				return true
-			end
-			m = m.Parent and m:FindFirstAncestorOfClass("Model")
-		end
-		return p:FindFirstAncestorOfClass("Tool") ~= nil or p:FindFirstAncestorOfClass("Camera") ~= nil
-	end
-	local function one(p)
-		if was[p] == nil and (p.ClassName == "Terrain" or person(p)) then
+	function NI_STARS(much)
+		amount = much
+		if amount > 0 then
+			conn = conn or NI_TIE(RunService.RenderStepped:Connect(NI_CC(step)))
 			return
 		end
-		local now = p.Color
-		if was[p] == nil or not near(now, wrote[p]) then
-			was[p] = now
-		end
-		local c = shade(was[p], p.Material)
-		wrote[p] = c
-		if not near(now, c) then
-			p.Color = c
-		end
-	end
-	local function back(p)
-		if p.Parent and near(p.Color, wrote[p]) then
-			p.Color = was[p]
-		end
-		was[p], wrote[p] = nil, nil
-	end
-	local function terrainTo(on)
-		local t = workspace:FindFirstChildOfClass("Terrain")
-		if not t then
-			return
-		end
-		if on and not land then
-			land = {}
-			for _, m in ipairs(Enum.Material:GetEnumItems()) do
-				local ok, c = pcall(t.GetMaterialColor, t, m)
-				if ok and c then
-					land[m] = c
-				end
-			end
-		end
-		for m, c in pairs(land or {}) do
-			pcall(t.SetMaterialColor, t, m, on and shade(c, m) or c)
-		end
-		if not on then
-			land = nil
-		end
-	end
-	local function through(list, fn)
-		run += 1
-		local mine = run
-		NI_TASK.spawn(function()
-			local from = os.clock()
-			for _, p in ipairs(list) do
-				if run ~= mine then
-					return
-				end
-				pcall(fn, p)
-				if os.clock() - from > 0.003 then
-					task.wait()
-					from = os.clock()
-				end
-			end
-		end)
-	end
-	local function isPart(p)
-		return p:IsA("BasePart")
-	end
-	local last = nil
-	function NI_MAP.sync(map, on, color)
-		cfg, colorOf = map, color
-		tint = map.tint ~= "game" and color(map.tint, nil) or nil
-		local says = { tostring(on), tostring(map.darken), tostring(map.strength), tint and tint:ToHex() or "" }
-		for _, k in ipairs(NI_MAP.groups) do
-			own[k] = map[k] ~= "game" and color(map[k], nil) or nil
-			table.insert(says, own[k] and own[k]:ToHex() or "")
-		end
-		local key = table.concat(says, " ")
-		if key == last then
-			return
-		end
-		last = key
+		starsOff()
+		nextStar = 0
 		if conn then
 			conn:Disconnect()
 			conn = nil
 		end
-		if on then
-			active = true
-			conn = NI_TIE(workspace.DescendantAdded:Connect(NI_CC(function(p)
-				if isPart(p) then
-					NI_TASK.defer(function()
-						if conn and p.Parent then
-							pcall(one, p)
-						end
-					end)
-				end
-			end)))
-			terrainTo(true)
-			local list = {}
-			for _, p in ipairs(workspace:GetDescendants()) do
-				if isPart(p) then
-					table.insert(list, p)
-				end
-			end
-			through(list, one)
-		elseif active then
-			active = false
-			terrainTo(false)
-			local list = {}
-			for p in pairs(was) do
-				table.insert(list, p)
-			end
-			through(list, back)
+		if gui then
+			gui:Destroy()
+			gui = nil
 		end
 	end
 	if NI_ONKILL then
 		NI_ONKILL(function()
-			run += 1
-			terrainTo(false)
-			for p in pairs(table.clone(was)) do
-				pcall(back, p)
-			end
+			NI_STARS(0)
 		end)
 	end
 end
@@ -46736,7 +46292,6 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 		dusk = { faces = { 271042516, 271077243, 271042556, 271042310, 271042467, 271077958 }, time = 18.3, ambient = "5a4655", outdoor = "a07b92", air = { "ffc4dc", "8f5b7d", 0.3, 1.6, 0.8 }, stars = 400, clouds = { 0.45, "ffd3e4" } },
 		moonlit = { faces = { 155629671, 12064152, 155629677, 155629662, 155629666, 155629686 }, time = 0, ambient = "1e2536", outdoor = "3c4b6e", air = { "2b3756", "121a2c", 0.3, 0.6, 0 }, stars = 3000, moonsize = 14, clouds = { 0.2, "5e6d8f" } },
 		starry = { faces = { 248431616, 248431677, 248431598, 248431686, 248431611, 248431605 }, time = 0, ambient = "1a2030", outdoor = "36425e", air = { "1d2539", "0c1220", 0.25, 0.3, 0 }, stars = 5000, clouds = { 0.15, "4a5670" } },
-		aurora = { faces = { 8539982183, 8539981943, 8539981721, 8539981424, 8539980766, 8539981085 }, time = 0.5, ambient = "2a2240", outdoor = "5c4c7e", air = { "4b3c6e", "211a3a", 0.3, 0.8, 0.2 }, stars = 2500, clouds = { 0.1, "7a6aa0" } },
 		lunar = { faces = { 187713366, 187712428, 187712836, 187713755, 187714525, 187712111 }, time = 19.6, ambient = "2a2142", outdoor = "4c3c6e", air = { "4a3b7c", "1b1532", 0.28, 0.7, 0.1 }, stars = 0, celestial = false, clouds = { 0, "ffffff" } },
 		space = { faces = { 166509999, 166510057, 166510116, 166510092, 166510131, 166510114 }, time = 12, ambient = "303040", outdoor = "70707e", air = { "000000", "000000", 0, 0, 0 }, stars = 0, clouds = { 0, "ffffff" } },
 		galaxy = { faces = { 14164368678, 14164386126, 14164389230, 14164398493, 14164402782, 14164405298 }, time = 0, ambient = "2a2036", outdoor = "50406a", air = { "000000", "000000", 0, 0, 0 }, stars = 1500, celestial = false, clouds = { 0, "ffffff" } },
@@ -46745,7 +46300,7 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 		crimson = { faces = { 570555736, 570555964, 570555800, 570555840, 570555882, 570555929 }, time = 20, ambient = "401820", outdoor = "8a3445", air = { "b0283c", "400810", 0.3, 1.4, 0.6 }, stars = 800, clouds = { 0.3, "a03040" } },
 		vapor = { faces = { 8107841671, 6444884785, 8107841671, 8107841671, 8107841671, 8107849791 }, time = 14, ambient = "4a3a6a", outdoor = "9a80d0", air = { "b090ff", "6040c0", 0.28, 1.2, 0.4 }, stars = 0, clouds = { 0.3, "e0d0ff" } },
 	}
-	local SKY_ORDER = { "clear", "sunset", "dusk", "moonlit", "starry", "aurora", "lunar", "space", "galaxy", "nebula", "blaze", "crimson", "vapor" }
+	local SKY_ORDER = { "clear", "sunset", "dusk", "moonlit", "starry", "lunar", "space", "galaxy", "nebula", "blaze", "crimson", "vapor" }
 	local SKY_FACE_KEYS = { "SkyboxBk", "SkyboxDn", "SkyboxFt", "SkyboxLf", "SkyboxRt", "SkyboxUp" }
 
 	local BOOL = { k = "bool" }
@@ -46923,38 +46478,15 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 				images = "custom", rotate = "spin", rotation = "spin", turn = "spin", lighting = "light", itslight = "light",
 				star = "stars", starcount = "stars", sun = "sunsize", moon = "moonsize", cloud = "clouds", cover = "clouds",
 				cloudcover = "clouds", cloudcolour = "cloudcolor", clouddrift = "drift", drifting = "drift", fade = "smooth",
-				shootingstars = "shooting", meteors = "shooting", northernlights = "aurora", auroracolour = "auroracolor",
+				shootingstars = "shooting", meteors = "shooting",
 			},
 		},
 		living = {
 			title = "Sky",
-			defaults = { aurora = false, auroracolor = "natural", shooting = 0 },
-			spec = { aurora = BOOL, auroracolor = col("natural", "accent", "global"), shooting = num(0, 1) },
-			order = { "aurora", "auroracolor", "shooting" },
+			defaults = { shooting = 0 },
+			spec = { shooting = num(0, 1) },
+			order = { "shooting" },
 			alias = {},
-		},
-		weather = {
-			title = "Weather",
-			defaults = { on = false, kind = "rain", amount = 0.5, speed = 1, wind = 0.3, size = 1, color = "natural" },
-			spec = {
-				on = BOOL, kind = pick("rain", "snow", "leaves", "fireflies", "dust"), amount = num(0.05, 1), speed = num(0.2, 2), wind = num(0, 1),
-				size = num(0.5, 2), color = col("natural", "accent", "global"),
-			},
-			order = { "on", "kind", "amount", "speed", "wind", "size", "color" },
-			alias = { type = "kind", preset = "kind", look = "kind", much = "amount", density = "amount", fall = "speed", colour = "color" },
-		},
-		map = {
-			title = "Map colours",
-			defaults = {
-				on = false, darken = 0, tint = "game", strength = 0.7,
-				grass = "game", wood = "game", stone = "game", metal = "game", glass = "game", plastic = "game",
-			},
-			spec = {
-				on = BOOL, darken = num(0, 0.95), tint = col("game", "accent"), strength = num(0, 1),
-				grass = col("game", "accent"), wood = col("game", "accent"), stone = col("game", "accent"), metal = col("game", "accent"), glass = col("game", "accent"), plastic = col("game", "accent"),
-			},
-			order = { "on", "darken", "tint", "strength", "grass", "wood", "stone", "metal", "glass", "plastic" },
-			alias = { dark = "darken", darker = "darken", color = "tint", colour = "tint", tintcolor = "tint", amount = "strength", ground = "grass", rock = "stone", concrete = "stone", planks = "wood", neon = "glass", other = "plastic" },
 		},
 		crosshair = {
 			title = "Crosshair",
@@ -47036,7 +46568,7 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 		pcall(updatesaves)
 		if group == "crosshair" then
 			drawCross()
-		elseif group == "weather" or group == "living" or group == "map" then
+		elseif group == "living" then
 			ownSync()
 		else
 			potatoSync()
@@ -47199,7 +46731,7 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 	local L = { world = false, shader = false, sky = false, potato = false }
 	local function live()
 		local safe = NI_SAFE ~= nil and NI_SAFE.on()
-		L.world, L.shader, L.sky, L.potato, L.map = not safe and W.on, not safe and S.on, not safe and SK.on, not safe and W.potato, not safe and CFG.map.on
+		L.world, L.shader, L.sky, L.potato = not safe and W.on, not safe and S.on, not safe and SK.on, not safe and W.potato
 		return safe
 	end
 	local function build()
@@ -47789,12 +47321,8 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 	end
 
 	function ownSync()
-		live()
-		if NI_WEATHER then
-			NI_WEATHER.sync(CFG.weather, CFG.living, colorOf)
-		end
-		if NI_MAP then
-			NI_MAP.sync(CFG.map, L.map, colorOf)
+		if NI_STARS then
+			NI_STARS(CFG.living.shooting)
 		end
 	end
 	local cg = Instance.new("ScreenGui")
@@ -48390,29 +47918,6 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 		end
 	end
 
-	local function follows()
-		for _, x in ipairs({ { CFG.weather, "color" }, { CFG.living, "auroracolor" }, { CFG.map, "tint" }, { CFG.map, "grass" }, { CFG.map, "wood" }, { CFG.map, "stone" }, { CFG.map, "metal" }, { CFG.map, "glass" }, { CFG.map, "plastic" } }) do
-			if x[1][x[2]] == "accent" or x[1][x[2]] == "global" then
-				return true
-			end
-		end
-		return false
-	end
-	local ownAccent, ownAt = nil, 0
-	NI_TIE(RunService.Heartbeat:Connect(NI_CC(function()
-		local now = os.clock()
-		if now >= ownAt then
-			ownAt = now + 0.25
-			local key = follows() and colorOf("accent", WHITE):ToHex() .. colorOf("global", WHITE):ToHex() or nil
-			if key ~= ownAccent then
-				ownAccent = key
-				if key and (CFG.weather.on or CFG.living.aurora or L.map) then
-					ownSync()
-				end
-			end
-		end
-	end)))
-
 	function NI_WORLDKEEP(on)
 		if on == nil or on == (GAMES[HERE] ~= nil) then
 			return GAMES[HERE] ~= nil
@@ -48498,8 +48003,6 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 				table.insert(out, k)
 			end
 			if group == "sky" then
-				table.insert(out, "aurora")
-				table.insert(out, "auroracolor")
 				table.insert(out, "shooting")
 			end
 			return out
@@ -48530,7 +48033,7 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 		return nil
 	end
 	function NI_WORLDSTATE()
-		return { world = W.on, fullbright = W.on and W.fullbright, shaders = S.on, preset = S.preset, sky = SK.on, skypreset = SK.preset, potato = W.potato, crosshair = C.on, weather = CFG.weather.on and CFG.weather.kind or false, map = CFG.map.on }
+		return { world = W.on, fullbright = W.on and W.fullbright, shaders = S.on, preset = S.preset, sky = SK.on, skypreset = SK.preset, potato = W.potato, crosshair = C.on }
 	end
 
 	local function quiet(args)
@@ -48654,44 +48157,6 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 		end
 		changed(group)
 	end
-	addcmd("weather", {}, function(args, speaker)
-		local a = args[1] and lower(args[1])
-		if a == nil or a == "on" or a == "off" or a == "nonotify" then
-			onOff("weather", a ~= "nonotify" and a or nil)
-		else
-			local ok, msg = setKey("weather", "kind", a)
-			if not ok then
-				tell(args, "Weather", msg)
-			end
-		end
-	end)
-	addcmd("unweather", { "noweather", "stopweather" }, function(args, speaker)
-		onOff("weather", "off")
-	end)
-	addcmd("weatherset", {}, setCmd("weather"))
-	addcmd("mapcolors", { "mapcolours", "mapcolor", "mapcolour" }, function(args, speaker)
-		local a = args[1] and lower(args[1])
-		if a == nil or a == "on" or a == "off" or a == "nonotify" then
-			onOff("map", a ~= "nonotify" and a or nil)
-			local M = CFG.map
-			local plain = M.darken == 0 and M.tint == "game"
-			for _, k in ipairs(NI_MAP and NI_MAP.groups or {}) do
-				plain = plain and M[k] == "game"
-			end
-			if M.on and plain then
-				tell(args, "Map colours", "On, but nothing is set yet: mapset darken 0.5, or the World page's Map tab")
-			end
-		else
-			local ok, msg = setKey("map", "tint", a)
-			if not ok then
-				tell(args, "Map colours", msg)
-			end
-		end
-	end)
-	addcmd("unmapcolors", { "unmapcolours", "nomapcolors", "unmapcolor" }, function(args, speaker)
-		onOff("map", "off")
-	end)
-	addcmd("mapset", {}, setCmd("map"))
 	addcmd("keepworld", {}, function(args, speaker)
 		local a = args[1] and lower(args[1])
 		local on = a ~= "off" and (a == "on" or not NI_WORLDKEEP())
@@ -48971,11 +48436,9 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 				ui:note("A skybox and the light that goes with it. It sits in Lighting, where the game can see it.")
 			end)
 			p:box("Living sky", "right", function(ui)
-				toggle(p, ui, "living", "aurora", "Aurora")
-				color(p, ui, "living", "auroracolor", "Aurora colour", { "natural", "custom", "accent", "global" })
 				slide(p, ui, "living", "shooting", "Shooting stars"):tooltip("0: none. 1: about one a second")
 				slide(p, ui, "sky", "drift", "Drifting clouds")
-				ui:note("The aurora and shooting stars are drawn by Nil alone, so they work with the sky off and in safe mode. Clouds drift with the world's wind.")
+				ui:note("Shooting stars are drawn by Nil alone, so they work with the sky off and in safe mode. Clouds drift with the world's wind.")
 			end)
 			p:box("Details", "right", function(ui)
 				values(p, ui, "sky", { { "stars", "Stars" }, { "clouds", "Clouds" } })
@@ -48992,36 +48455,6 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 					return (SK.custom:gsub(",", " "))
 				end)
 				ui:note("Then pick Custom as the look.")
-			end)
-		end
-		local function weatherTab(p)
-			p:box("Weather", "left", function(ui)
-				toggle(p, ui, "weather", "on", "Weather")
-				pick(p, ui, "weather", "kind", "Kind", GROUPS.weather.spec.kind.list)
-				slide(p, ui, "weather", "amount", "Amount")
-				slide(p, ui, "weather", "speed", "Speed")
-				ui:note("On your screen only. It stops under a roof.")
-			end)
-			p:box("Details", "right", function(ui)
-				slide(p, ui, "weather", "wind", "Wind")
-				slide(p, ui, "weather", "size", "Size")
-				color(p, ui, "weather", "color", "Colour", { "natural", "custom", "accent", "global" })
-			end)
-		end
-		local MATERIAL = { "game", "custom", "accent" }
-		local function mapTab(p)
-			safeNote(p)
-			p:box("Map colours", "left", function(ui)
-				toggle(p, ui, "map", "on", "Change the map's colours")
-				slide(p, ui, "map", "darken", "Darker")
-				color(p, ui, "map", "tint", "Tint", MATERIAL)
-				slide(p, ui, "map", "strength", "Tint strength")
-				ui:note("This recolours the game's own parts on your side, so the game's scripts could notice. Off puts every colour back.")
-			end)
-			p:box("By material", "right", function(ui)
-				for _, m in ipairs({ { "grass", "Grass, ground" }, { "wood", "Wood" }, { "stone", "Stone, concrete" }, { "metal", "Metal" }, { "glass", "Glass, neon" }, { "plastic", "Plastic, rest" } }) do
-					color(p, ui, "map", m[1], m[2], MATERIAL)
-				end
 			end)
 		end
 		local function shadersTab(p)
@@ -49112,7 +48545,7 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 				ui:note("For more FPS: plain parts, no textures, particles, shadows or water waves, lowest quality. Off puts it all back.")
 			end)
 			p:box("Start over", "right", function(ui)
-				for _, r in ipairs({ { "Lighting", "world" }, { "Sky", "sky" }, { "Weather", "weather" }, { "Map colours", "map" }, { "Shaders", "shader" }, { "Crosshair", "crosshair" } }) do
+				for _, r in ipairs({ { "Lighting", "world" }, { "Sky", "sky" }, { "Shaders", "shader" }, { "Crosshair", "crosshair" } }) do
 					ui:confirm("Reset " .. r[1]:lower(), function()
 						reset(r[2])
 						if r[2] == "sky" then
@@ -49127,8 +48560,6 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 		NI_MENU.add({ id = "world", title = "World", icon = "world", group = "look", order = 2, index = true, tabs = {
 			{ id = "lighting", title = "Lighting", build = lightingTab },
 			{ id = "sky", title = "Sky", build = skyTab },
-			{ id = "weather", title = "Weather", build = weatherTab },
-			{ id = "map", title = "Map", build = mapTab },
 			{ id = "shaders", title = "Shaders", build = shadersTab },
 			{ id = "screen", title = "Screen", build = screenTab },
 		} })
@@ -49137,7 +48568,7 @@ if not NI_SKIPSTAGE("nil/world", "nil/esp") then
 	if NI_SAFE then
 		NI_SAFE.changed(function(on)
 			local was = {}
-			for _, x in ipairs({ { W.on, "World" }, { S.on, "Shaders" }, { SK.on, "Sky" }, { W.potato, "Potato mode" }, { CFG.map.on, "Map colours" } }) do
+			for _, x in ipairs({ { W.on, "World" }, { S.on, "Shaders" }, { SK.on, "Sky" }, { W.potato, "Potato mode" } }) do
 				if x[1] then
 					table.insert(was, x[2])
 				end
@@ -49930,9 +49361,6 @@ do
 		{ "Glow round bodies", esp("glow"), "espset chams on;espset glow on", "espset glow off", "Chams: a soft light round the nearest bodies", true },
 		{ "Key list", function() return saved("keyhud") end, "keyhud on", "keyhud off", "What is on which key, lit while it's on" },
 		{ "Target card", function() return saved("targetcard") end, "targetcard on", "targetcard off", "Who Combat is locked on, or the nearest one you marked with target" },
-		{ "Rain", function()
-			return (NI_WORLDSTATE and NI_WORLDSTATE() or {}).weather == "rain"
-		end, "weather rain", "unweather", "Weather, on your screen only. World > Weather has snow, leaves, fireflies and dust" },
 	}
 	local function clock(seconds)
 		local h, m, s = math.floor(seconds / 3600), math.floor(seconds / 60) % 60, math.floor(seconds) % 60
@@ -50057,7 +49485,6 @@ do
 			ui:buttons({
 				{ "Explorer", function() execCmd("explorer") end },
 				{ "Walking", function() NI_page("automation", "path") end },
-				{ "Map colours", function() NI_page("world", "map") end },
 			})
 		end)
 		p:box("Recent commands", "wide", function(ui)
@@ -51010,18 +50437,18 @@ do
 		end)
 	end
 
-	NI_MENU.add({ id = "automation", title = "Automation", icon = "macros", group = "tools", order = 1, tabs = {
-		{ id = "keys", title = "Keys", build = keysTab, index = true },
+	NI_MENU.add({ id = "binds", title = "Binds", icon = "keybinds", group = "tools", order = 0, index = true, tabs = {
+		{ id = "keys", title = "Keys", build = keysTab },
 		{ id = "events", title = "Events", build = eventsTab },
 	} })
 	function NI_REFRESHPLUGINBINDS()
-		NI_MENU.rebuild("automation", "keys")
+		NI_MENU.rebuild("binds", "keys")
 	end
 	function NI_BINDFOR(cmd)
 		new = blank()
 		new.cmd = tostring(cmd)
-		NI_MENU.rebuild("automation", "keys")
-		NI_MENU.show("automation", "keys")
+		NI_MENU.rebuild("binds", "keys")
+		NI_MENU.show("binds", "keys")
 	end
 end
 NI_STAGE("nil/shortcuts")
@@ -51212,9 +50639,9 @@ do
 		end)
 	end
 
-	NI_MENU.add({ id = "shortcuts", into = "automation", tabs = {
-		{ id = "waypoints", title = "Waypoints", build = waypointsTab, order = 6, index = true },
-		{ id = "autorun", title = "Auto-run", build = autorunTab, order = 7 },
+	NI_MENU.add({ id = "automation", title = "Automation", icon = "macros", group = "tools", order = 1, tabs = {
+		{ id = "waypoints", title = "Waypoints", build = waypointsTab, order = 4, index = true },
+		{ id = "autorun", title = "Auto-run", build = autorunTab, order = 5 },
 	} })
 	NI_MENU.add({ id = "shortcuts2", into = "commands", tabs = {
 		{ id = "aliases", title = "Aliases", build = aliasesTab, order = 4 },
@@ -52065,9 +51492,9 @@ NI_STAGE("nil/automation")
 	end
 
 	NI_MENU.add({ id = "macros", into = "automation", index = true, tabs = {
-		{ id = "macros", title = "Macros", build = macrosTab, order = 3 },
-		{ id = "recorder", title = "Recorder", build = recorderTab, order = 4 },
-		{ id = "path", title = "Walking", build = pathTab, order = 5 },
+		{ id = "macros", title = "Macros", build = macrosTab, order = 1 },
+		{ id = "recorder", title = "Recorder", build = recorderTab, order = 2 },
+		{ id = "path", title = "Walking", build = pathTab, order = 3 },
 	} })
 	function NI_MACROEDIT(name)
 		local m = NI_MACRO.get(name)
@@ -57415,7 +56842,7 @@ NI_STAGE("nil/protection")
 		end
 		local w = NI_WORLDSTATE and NI_WORLDSTATE() or {}
 		if not NI_SAFE.on() then
-			for _, x in ipairs({ { "world", "World", "lighting values", "unworld" }, { "shaders", "Shaders", "effects in Lighting", "unshader" }, { "sky", "Sky", "a sky in Lighting", "unsky" }, { "potato", "Potato mode", "the map's materials", "unpotato" }, { "map", "Map colours", "the colour of the map's parts", "unmapcolors" } }) do
+			for _, x in ipairs({ { "world", "World", "lighting values", "unworld" }, { "shaders", "Shaders", "effects in Lighting", "unshader" }, { "sky", "Sky", "a sky in Lighting", "unsky" }, { "potato", "Potato mode", "the map's materials", "unpotato" } }) do
 				if w[x[1]] then
 					add(x[2], x[3], function()
 						execCmd(x[4] .. " nonotify")
@@ -57807,7 +57234,7 @@ do
 			ui:button("Macros", function() NI_page("automation", "macros") end)
 		end)
 		p:box("Event binds", "left", function(ui)
-			ui:label("They run a command when something happens in the game (Automation > Events). $1, $2 in the command are what the event passes on:")
+			ui:label("They run a command when something happens in the game (Binds > Events). $1, $2 in the command are what the event passes on:")
 			ui:note("goto $1 on OnChatted takes you to whoever chats.")
 			ui:button("Event binds", function() NI_page("events") end)
 		end)
@@ -58248,7 +57675,6 @@ do
 		{ "NI_MACROEDIT", function() return NI_MACROEDIT end, function(v) NI_MACROEDIT = v end },
 		{ "NI_MACROKEYS", function() return NI_MACROKEYS end, function(v) NI_MACROKEYS = v end },
 		{ "NI_MAKE", function() return NI_MAKE end, function(v) NI_MAKE = v end },
-		{ "NI_MAP", function() return NI_MAP end, function(v) NI_MAP = v end },
 		{ "NI_MARK", function() return NI_MARK end, function(v) NI_MARK = v end },
 		{ "NI_MARKED", function() return NI_MARKED end, function(v) NI_MARKED = v end },
 		{ "NI_MENU", function() return NI_MENU end, function(v) NI_MENU = v end },
@@ -58350,6 +57776,7 @@ do
 		{ "NI_SPECTATE", function() return NI_SPECTATE end, function(v) NI_SPECTATE = v end },
 		{ "NI_SPECTATING", function() return NI_SPECTATING end, function(v) NI_SPECTATING = v end },
 		{ "NI_STAGE", function() return NI_STAGE end, function(v) NI_STAGE = v end },
+		{ "NI_STARS", function() return NI_STARS end, function(v) NI_STARS = v end },
 		{ "NI_STARTERS", function() return NI_STARTERS end, function(v) NI_STARTERS = v end },
 		{ "NI_STOCK", function() return NI_STOCK end, function(v) NI_STOCK = v end },
 		{ "NI_SWITCHPLUGIN", function() return NI_SWITCHPLUGIN end, function(v) NI_SWITCHPLUGIN = v end },
@@ -58391,7 +57818,6 @@ do
 		{ "NI_WATERMARKADD", function() return NI_WATERMARKADD end, function(v) NI_WATERMARKADD = v end },
 		{ "NI_WATERMARKITEMS", function() return NI_WATERMARKITEMS end, function(v) NI_WATERMARKITEMS = v end },
 		{ "NI_WATERMARKREFRESH", function() return NI_WATERMARKREFRESH end, function(v) NI_WATERMARKREFRESH = v end },
-		{ "NI_WEATHER", function() return NI_WEATHER end, function(v) NI_WEATHER = v end },
 		{ "NI_WEB", function() return NI_WEB end, function(v) NI_WEB = v end },
 		{ "NI_WEBLIST", function() return NI_WEBLIST end, function(v) NI_WEBLIST = v end },
 		{ "NI_WEBOFF", function() return NI_WEBOFF end, function(v) NI_WEBOFF = v end },

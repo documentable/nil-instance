@@ -11,7 +11,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/documentable/nil-inst
 ## What it does
 
 - **ESP:** Players, NPCs, dropped items, and chams.
-- **World:** Mess with lighting, skies, weather, and half assed shaders.
+- **World:** Mess with lighting, skies, and half assed shaders.
 - **Macros:** Record your own macros, has a scripting api.
 - **Explorer:** Browse the entire game tree. Scripts, assets, instances, remotes.
 - **Plugins:** Make your own `.nil` plugins, we have a good api.
