@@ -14,6 +14,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/documentable/nil-inst
 - **World:** Mess with lighting, skies, and half assed shaders.
 - **Macros:** Record your own macros, has a scripting api.
 - **Explorer:** Browse the entire game tree. Scripts, assets, instances, remotes.
+- **Parts:** Grab every unanchored part. Orbit, wings, giant hand, black hole, fling people with them.
 - **Plugins:** Make your own `.nil` plugins, we have a good api.
 - **Safe mode:** Harder to detect (disables shit like hooks and movement).
 

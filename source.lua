@@ -419,7 +419,7 @@ do
 		end)
 	end
 end
-NI_LOADMAP('1:iy/01-start.lua:1;16:nil/loader.lua:1;425:nil/fonts.lua:1;488:iy/02-services.lua:1;596:nil/icons.lua:1;612:iy/03-gui-instances.lua:1;698:iy/06-helpers.lua:1;863:iy/07-event-editor.lua:1;993:iy/09-defaults.lua:1;1055:nil/save-file.lua:1;1069:iy/10-saves.lua:1;1233:nil/safe.lua:1;1685:nil/paint.lua:1;1784:nil/kit.lua:1;4758:iy/11-notify-logs.lua:1;4995:iy/12-command-list.lua:1;5472:iy/13-command-system.lua:1;5897:iy/14-player-select.lua:1;6139:nil/who.lua:1;6362:iy/15-exec.lua:1;6409:nil/lists.lua:1;6542:iy/16-binds.lua:1;6676:nil/keys.lua:1;7155:nil/complete.lua:1;7577:nil/hud.lua:1;7797:nil/menu.lua:1;9520:nil/vis.lua:1;9944:nil/frames.lua:1;10070:nil/esp.lua:1;16924:iy/17-clicktp.lua:1;16979:iy/18-teleport.lua:1;16988:iy/19-commands-a.lua:1;17516:nil/builtins.lua:1;17801:nil/extras.lua:1;18227:nil/pages.lua:1;18844:nil/marks.lua:1;19017:nil/hooks.lua:1;19824:nil/target.lua:1;20178:nil/path.lua:1;26381:nil/draw.lua:1;27183:nil/find.lua:1;27301:nil/plugenv.lua:1;27657:nil/plugmore.lua:1;28493:nil/plughooks.lua:1;28971:nil/plugreach.lua:1;29662:nil/plugself.lua:1;30126:nil/plugscreen.lua:1;30547:nil/plugwrite.lua:1;30959:nil/pluginapi.lua:1;34794:nil/plugtypes.lua:1;35503:iy/20-commands-b.lua:1;36259:iy/21-commands-c.lua:1;37197:iy/22-commands-d.lua:1;38553:nil/travel.lua:1;38937:nil/spectate.lua:1;39157:nil/macrolang.lua:1;40641:nil/macrohelp.lua:1;41055:nil/macro.lua:1;44104:nil/macropanel.lua:1;44228:nil/modules.lua:1;44666:nil/ui.lua:1;45293:nil/onscreen.lua:1;45531:nil/theme.lua:1;45625:nil/settings.lua:1;46138:nil/stars.lua:1;46261:nil/world.lua:1;48598:nil/general.lua:1;49083:nil/waypoints.lua:1;49338:nil/home.lua:1;49543:nil/commands.lua:1;49833:nil/players.lua:1;50143:nil/binds.lua:1;50455:nil/shortcuts.lua:1;50652:nil/record.lua:1;51029:nil/automation.lua:1;51509:nil/explorer.lua:1;51512:explorer/core.lua:1;51982:explorer/search.lua:1;52312:explorer/tree.lua:1;52738:explorer/props.lua:1;53213:explorer/view.lua:1;53339:explorer/code.lua:1;53739:explorer/assets.lua:1;53985:explorer/remotedata.lua:1;54511:explorer/remotes.lua:1;55703:explorer/tools.lua:1;56249:nil/explorer.lua:3;56376:nil/logs.lua:1;56578:nil/protection.lua:1;57192:nil/help.lua:1;57256:nil/kill.lua:1;57360:nil/version.lua:1;57386:iy/23-startup.lua:1;57559:nil/seal.lua:1;57834:nil/seal.lua:3;57957:nil/seal.lua:4')
+NI_LOADMAP('1:iy/01-start.lua:1;16:nil/loader.lua:1;425:nil/fonts.lua:1;488:iy/02-services.lua:1;596:nil/icons.lua:1;612:iy/03-gui-instances.lua:1;698:iy/06-helpers.lua:1;863:iy/07-event-editor.lua:1;993:iy/09-defaults.lua:1;1055:nil/save-file.lua:1;1069:iy/10-saves.lua:1;1233:nil/safe.lua:1;1686:nil/paint.lua:1;1785:nil/kit.lua:1;4759:iy/11-notify-logs.lua:1;4996:iy/12-command-list.lua:1;5492:iy/13-command-system.lua:1;5917:iy/14-player-select.lua:1;6159:nil/who.lua:1;6382:iy/15-exec.lua:1;6429:nil/lists.lua:1;6562:iy/16-binds.lua:1;6696:nil/keys.lua:1;7175:nil/complete.lua:1;7597:nil/hud.lua:1;7817:nil/menu.lua:1;9540:nil/vis.lua:1;9964:nil/frames.lua:1;10090:nil/esp.lua:1;16944:iy/17-clicktp.lua:1;16999:iy/18-teleport.lua:1;17008:iy/19-commands-a.lua:1;17536:nil/builtins.lua:1;17821:nil/extras.lua:1;18247:nil/pages.lua:1;18864:nil/marks.lua:1;19037:nil/hooks.lua:1;19844:nil/target.lua:1;20198:nil/path.lua:1;26401:nil/draw.lua:1;27203:nil/find.lua:1;27321:nil/plugenv.lua:1;27677:nil/plugmore.lua:1;28513:nil/plughooks.lua:1;28991:nil/plugreach.lua:1;29682:nil/plugself.lua:1;30146:nil/plugscreen.lua:1;30567:nil/plugwrite.lua:1;30979:nil/pluginapi.lua:1;34814:nil/plugtypes.lua:1;35523:iy/20-commands-b.lua:1;36279:iy/21-commands-c.lua:1;37217:iy/22-commands-d.lua:1;38575:nil/travel.lua:1;38959:nil/spectate.lua:1;39179:nil/loose.lua:1;40249:nil/macrolang.lua:1;41733:nil/macrohelp.lua:1;42147:nil/macro.lua:1;45196:nil/macropanel.lua:1;45320:nil/modules.lua:1;45767:nil/ui.lua:1;46394:nil/onscreen.lua:1;46632:nil/theme.lua:1;46726:nil/settings.lua:1;47239:nil/stars.lua:1;47362:nil/world.lua:1;49699:nil/general.lua:1;50187:nil/waypoints.lua:1;50442:nil/home.lua:1;50648:nil/commands.lua:1;50938:nil/players.lua:1;51248:nil/binds.lua:1;51560:nil/shortcuts.lua:1;51757:nil/record.lua:1;52134:nil/automation.lua:1;52614:nil/explorer.lua:1;52617:explorer/core.lua:1;53087:explorer/search.lua:1;53417:explorer/tree.lua:1;53843:explorer/props.lua:1;54318:explorer/view.lua:1;54444:explorer/code.lua:1;54844:explorer/assets.lua:1;55090:explorer/remotedata.lua:1;55616:explorer/remotes.lua:1;56808:explorer/tools.lua:1;57354:nil/explorer.lua:3;57481:nil/logs.lua:1;57683:nil/protection.lua:1;58297:nil/help.lua:1;58361:nil/kill.lua:1;58465:nil/version.lua:1;58491:iy/23-startup.lua:1;58664:nil/seal.lua:1;58940:nil/seal.lua:3;59063:nil/seal.lua:4')
 local __ni_ok = xpcall(function(...)
 NI_STAGE("nil/fonts")
 function NI_LOADFONT(name, url, ext, fallback, size, sum)
@@ -1289,7 +1289,8 @@ do
 			tools notools deleteselectedtool grabtools equiptools unequiptools droptools droppabletools reach boxreach grippos usetools
 			touchinterests fireclickdetectors fireproximityprompts instantproximityprompts noclickdetectorlimits noproximitypromptlimits
 			disableproximityprompts enableproximityprompts handlekill hitbox hitboxes antifling freezeunanchored tpunanchored
-			thawunanchored clickdelete removeterrain light]]) },
+			thawunanchored clickdelete removeterrain light partorbit partwings partshield clickfling parthand blackhole gravitygun
+			partchase flingaura unparts]]) },
 		{ "it changes the game's own screens", set([[
 			enable disable showguis hideguis nobgui loopnobgui promptr6 promptr15 inspect console clearerror antigameplaypaused]]) },
 		{ "it changes what you hear or say", set("listento muteallvoices unmuteallvoices mutevc unmutevc") },
@@ -5433,6 +5434,25 @@ CMDs[#CMDs + 1] = {GROUP = 'Parts and terrain'}
 CMDs[#CMDs + 1] = {NAME = 'tpunanchored / tpua [player or npc]', DESC = 'Teleports loose parts to a player'}
 CMDs[#CMDs + 1] = {NAME = 'freezeunanchored / freezeua', DESC = 'Freezes loose parts'}
 CMDs[#CMDs + 1] = {NAME = 'thawunanchored / thawua / unfreezeua', DESC = 'Unfreezes loose parts'}
+CMDs[#CMDs + 1] = {NAME = 'partorbit / porbit [radius] [speed] [height]', DESC = 'Loose parts circle you. These all have their settings and keys on the Parts page; again without a number turns them off'}
+CMDs[#CMDs + 1] = {NAME = 'unpartorbit / unporbit', DESC = 'Stops partorbit'}
+CMDs[#CMDs + 1] = {NAME = 'partwings / pwings [length] [flapping]', DESC = 'Wings of loose parts on your back'}
+CMDs[#CMDs + 1] = {NAME = 'unpartwings / unpwings', DESC = 'Stops partwings'}
+CMDs[#CMDs + 1] = {NAME = 'partshield / pshield [radius] [speed]', DESC = 'A ball of loose parts round you'}
+CMDs[#CMDs + 1] = {NAME = 'unpartshield / unpshield', DESC = 'Stops partshield'}
+CMDs[#CMDs + 1] = {NAME = 'clickfling / cfling', DESC = 'Loose parts wait above you; click and they fling whoever is there, then come back'}
+CMDs[#CMDs + 1] = {NAME = 'unclickfling / uncfling', DESC = 'Stops clickfling'}
+CMDs[#CMDs + 1] = {NAME = 'parthand / phand [size] [height]', DESC = 'A giant hand of loose parts above you: it follows your mouse, bends its fingers, smashes and points'}
+CMDs[#CMDs + 1] = {NAME = 'unparthand / unphand', DESC = 'Stops parthand'}
+CMDs[#CMDs + 1] = {NAME = 'blackhole [radius] [speed]', DESC = 'Pulls loose parts in where your mouse is; click moves it'}
+CMDs[#CMDs + 1] = {NAME = 'unblackhole', DESC = 'Stops blackhole'}
+CMDs[#CMDs + 1] = {NAME = 'gravitygun / gravgun [power]', DESC = 'Hold to carry a loose part, right click throws it'}
+CMDs[#CMDs + 1] = {NAME = 'ungravitygun / ungravgun', DESC = 'Stops gravitygun'}
+CMDs[#CMDs + 1] = {NAME = 'partchase / pchase [player or npc]', DESC = "Loose parts go after them until they're flung. It counts your ping"}
+CMDs[#CMDs + 1] = {NAME = 'unpartchase / unpchase', DESC = 'Stops partchase'}
+CMDs[#CMDs + 1] = {NAME = 'flingaura [range] [parts]', DESC = 'Loose parts fling anyone who comes close'}
+CMDs[#CMDs + 1] = {NAME = 'unflingaura', DESC = 'Stops flingaura'}
+CMDs[#CMDs + 1] = {NAME = 'unparts / stopparts', DESC = 'Stops everything on the Parts page'}
 CMDs[#CMDs + 1] = {NAME = 'removeterrain / rterrain / noterrain', DESC = 'Removes the terrain'}
 CMDs[#CMDs + 1] = {NAME = 'destroyheight / dh [num]', DESC = 'Sets the height below which parts are deleted'}
 CMDs[#CMDs + 1] = {GROUP = 'Mouse and keys'}
@@ -38365,6 +38385,7 @@ local badnames = {
 frozenParts = {}
 addcmd('freezeunanchored',{'freezeua'},function(args, speaker)
 	execCmd("thawunanchored")
+	if NI_LOOSE then NI_LOOSE.stop() end
 
 	local function FREEZENOOB(v)
 		if v:IsA("BasePart") and not v.Anchored then
@@ -38431,6 +38452,7 @@ addcmd('tpunanchored',{'tpua'},function(args, speaker)
 	local info = who and who:info()
 	local head = info and info.head
 	if not head then return why or who.name .. " has no body here right now" end
+	if NI_LOOSE then NI_LOOSE.stop() end
 	local Forces = {}
 	
 	for _, part in pairs(workspace:GetDescendants()) do
@@ -39152,6 +39174,1076 @@ NI_STAGE("nil/spectate")
 		StopFreecam()
 		NI_SPECTATE(nil)
 	end)
+end)()
+NI_STAGE("nil/loose")
+;(function()
+	local LP = Players.LocalPlayer
+	local V3, CF, TURN = Vector3.new, CFrame.new, CFrame.Angles
+	local PI, HUGE, ZERO, UP = math.pi, math.huge, Vector3.zero, Vector3.yAxis
+	local PUSH, DRAG, GAP = 30000, 1250, 0.6
+	local GAIN, FAST, KICK = PUSH / DRAG, 600, 9000
+	local FINGERS = { "index", "middle", "ring", "thumb", "pinky" }
+
+	local LIMITS = {
+		radius = { 3, 150, 15 }, speed = { 0, 20, 2 }, height = { -10, 60, 1 },
+		span = { 5, 80, 20 }, flap = { 0, 5, 1 },
+		shield = { 4, 60, 10 }, shieldspeed = { 0, 10, 0.5 },
+		size = { 5, 60, 14 }, above = { 5, 80, 16 }, pointers = { 1, 3, 3 },
+		power = { 50, 2000, 400 }, lead = { -300, 700, 0 },
+		hole = { 3, 60, 12 }, holespeed = { 0.5, 20, 4 },
+		reach = { 5, 80, 18 }, each = { 1, 10, 3 },
+	}
+	local KEYS = {
+		click = "MouseButton1", grab = "MouseButton1", throw = "MouseButton2", aim = "N", smash = "V", point = "B",
+		thumb = "G", index = "H", middle = "J", ring = "K", pinky = "L",
+	}
+	NI_SAVE.parts = type(NI_SAVE.parts) == "table" and NI_SAVE.parts or {}
+	local S = NI_SAVE.parts
+	for k, l in pairs(LIMITS) do
+		S[k] = math.clamp(tonumber(S[k]) or l[3], l[1], l[2])
+	end
+	for k, v in pairs(KEYS) do
+		S[k] = type(S[k]) == "string" and S[k] or v
+	end
+	S.aimmode = S.aimmode == "Hold" and "Hold" or "Toggle"
+	S.friends = S.friends ~= false
+	local function save()
+		pcall(updatesaves)
+	end
+
+	local T, mode, gunOn, auraOn = 0, nil, false, false
+	local base = CFrame.identity
+	local known, list, active, dirty, made = {}, {}, {}, false, 0
+	local shots, chase, cool = {}, nil, {}
+	local held, hole, fist, pointing, looking, handAt, clicked
+	local down, curl = {}, { thumb = 0, index = 0, middle = 0, ring = 0, pinky = 0 }
+	local conns, scan, began, told, wide = {}, nil, 0, false, nil
+
+	local owns = missing("function", isnetworkowner or is_network_owner)
+	local function mine(part)
+		if owns then
+			local ok, yes = pcall(owns, part)
+			if ok then
+				return yes == true
+			end
+		end
+		return part.ReceiveAge == 0
+	end
+	local function widen(on)
+		if not sethidden then
+			return
+		end
+		if on then
+			if not wide then
+				wide = {}
+				for _, k in ipairs({ "SimulationRadius", "MaximumSimulationRadius" }) do
+					local ok, v = pcall(gethidden or error, LP, k)
+					wide[k] = ok and tonumber(v) or 1000
+				end
+			end
+			pcall(sethidden, LP, "MaximumSimulationRadius", HUGE)
+			pcall(sethidden, LP, "SimulationRadius", HUGE)
+		elseif wide then
+			for k, v in pairs(wide) do
+				pcall(sethidden, LP, k, v)
+			end
+			wide = nil
+		end
+	end
+
+	local function taken(part, seen)
+		local a = part.Parent
+		while a and not a:IsA("Workspace") do
+			local no = seen[a]
+			if no == nil then
+				no = a:IsA("Tool") or a:IsA("Camera") or a == LP.Character or a:FindFirstChildOfClass("Humanoid") ~= nil
+				if not no and a:IsA("Model") and (a:FindFirstChildWhichIsA("VehicleSeat", true) or a:FindFirstChildWhichIsA("Seat", true)) then
+					no = a:GetExtentsSize().Magnitude < 90
+				end
+				seen[a] = no
+			end
+			if no then
+				return true
+			end
+			a = a.Parent
+		end
+		return a == nil
+	end
+	local AXES = { V3(1, 0, 0), V3(0, 1, 0), V3(0, 0, 1) }
+	local function measure(r)
+		local lo, hi
+		for _, q in ipairs(r.parts) do
+			local c, h = r.part.CFrame:ToObjectSpace(q.CFrame), q.Size / 2
+			local x, y, z = c.RightVector * h.X, c.UpVector * h.Y, c.LookVector * h.Z
+			local e = V3(math.abs(x.X) + math.abs(y.X) + math.abs(z.X), math.abs(x.Y) + math.abs(y.Y) + math.abs(z.Y), math.abs(x.Z) + math.abs(y.Z) + math.abs(z.Z))
+			lo = lo and lo:Min(c.Position - e) or c.Position - e
+			hi = hi and hi:Max(c.Position + e) or c.Position + e
+			r.solid = r.solid or q.CanCollide
+		end
+		local s = hi - lo
+		r.size, r.mid, r.bulk = s, CF((lo + hi) / -2), s.X * s.Y * s.Z
+		local o = { { s.X, 1 }, { s.Y, 2 }, { s.Z, 3 } }
+		table.sort(o, function(a, b)
+			return a[1] ~= b[1] and a[1] > b[1] or a[1] == b[1] and a[2] < b[2]
+		end)
+		r.h, r.w, r.d = o[1][1], o[2][1], o[3][1]
+		local to = {}
+		to[o[1][2]], to[o[2][2]], to[o[3][2]] = AXES[2], AXES[1], AXES[3]
+		if to[1]:Cross(to[2]):Dot(to[3]) < 0 then
+			to[o[3][2]] = -AXES[3]
+		end
+		local x, y, z = to[1], to[2], to[3]
+		r.fit = CF(0, 0, 0, x.X, y.X, z.X, x.Y, y.Y, z.Y, x.Z, y.Z, z.Z)
+	end
+	local function add(part, seen, skip)
+		local root = part.AssemblyRootPart
+		if not root or known[root] or skip[root] then
+			return
+		end
+		skip[root] = true
+		if root.Anchored then
+			return
+		end
+		local parts = { root }
+		for _, q in ipairs(root:GetConnectedParts(true)) do
+			if q ~= root then
+				table.insert(parts, q)
+			end
+		end
+		for _, q in ipairs(parts) do
+			if q:IsA("Seat") or q:IsA("VehicleSeat") or table.find(badnames, q.Name) or taken(q, seen) then
+				return
+			end
+		end
+		made += 1
+		local r = { part = root, parts = parts, next = 0, id = made }
+		measure(r)
+		known[root] = r
+		table.insert(list, r)
+		dirty = true
+	end
+	local function search()
+		while true do
+			local seen, skip = {}, {}
+			for i, v in ipairs(workspace:GetDescendants()) do
+				if v:IsA("BasePart") and not v.Anchored then
+					add(v, seen, skip)
+				end
+				if i % 3000 == 0 then
+					coroutine.yield()
+				end
+			end
+			local again = T + 3
+			repeat
+				coroutine.yield()
+			until T >= again
+		end
+	end
+
+	local function clean(part)
+		for _, c in ipairs(part:GetChildren()) do
+			if c:IsA("BodyPosition") or c:IsA("BodyGyro") then
+				c:Destroy()
+			end
+		end
+	end
+	local function hold(r)
+		if r.pos and r.pos.Parent and r.gyro.Parent then
+			return
+		end
+		local p = r.part
+		clean(p)
+		local force = V3(HUGE, HUGE, HUGE)
+		local pos, gyro = Instance.new("BodyPosition"), Instance.new("BodyGyro")
+		pos.P, pos.D, pos.MaxForce, pos.Position = PUSH, DRAG, force, p.Position
+		gyro.P, gyro.MaxTorque, gyro.CFrame = 12000, force, p.CFrame
+		pos.Parent, gyro.Parent = p, p
+		r.pos, r.gyro, r.last = pos, gyro, nil
+		if not r.off then
+			r.off = {}
+			for _, q in ipairs(r.parts) do
+				if q.CanCollide then
+					q.CanCollide = false
+					table.insert(r.off, q)
+				end
+			end
+		end
+	end
+	local function free(r)
+		if not r.pos then
+			return
+		end
+		r.pos:Destroy()
+		r.gyro:Destroy()
+		for _, q in ipairs(r.off) do
+			q.CanCollide = true
+		end
+		if r.back then
+			r.part.CFrame = r.back
+			r.part.AssemblyLinearVelocity, r.part.AssemblyAngularVelocity = ZERO, ZERO
+		end
+		r.pos, r.gyro, r.off, r.back, r.last, r.to = nil, nil, nil, nil, nil, nil
+	end
+	local function drive(r, goal, dt)
+		hold(r)
+		local p, at = r.part, goal.Position
+		local v = r.last and (at - r.last) / dt or ZERO
+		r.last = at
+		if v.Magnitude > 4000 then
+			v = ZERO
+		end
+		local go = (at - p.Position) * GAIN
+		if go.Magnitude > FAST then
+			go = go.Unit * FAST
+		end
+		go += v
+		r.pos.Position = p.Position + go / GAIN
+		r.gyro.CFrame = goal
+		p.AssemblyLinearVelocity = go
+	end
+
+	local skipped, cast = nil, RaycastParams.new()
+	cast.FilterType = Enum.RaycastFilterType.Exclude
+	local function pointer(through)
+		if through or not skipped then
+			local out = { LP.Character }
+			for _, r in ipairs(through and {} or list) do
+				table.move(r.parts, 1, #r.parts, #out + 1, out)
+			end
+			cast.FilterDescendantsInstances = out
+			skipped = not through and out or nil
+		end
+		local at = UserInputService:GetMouseLocation()
+		local ray = workspace.CurrentCamera:ViewportPointToRay(at.X, at.Y)
+		local hit = workspace:Raycast(ray.Origin, ray.Direction * 5000, cast)
+		return hit and hit.Position or ray.Origin + ray.Direction * 200, hit and hit.Instance, ray
+	end
+
+	local function people()
+		local out = {}
+		for _, plr in ipairs(Players:GetPlayers()) do
+			if plr ~= LP and not (S.friends and (NI_ISFRIEND(plr) or NI_MARK(plr) == "whitelist")) then
+				local w = NI_SOMEONE(plr)
+				if w:alive() then
+					table.insert(out, w)
+				end
+			end
+		end
+		return out
+	end
+	local function closest(from, far)
+		local best
+		for _, w in ipairs(people()) do
+			local d = (w:at() - from).Magnitude
+			if d < far then
+				best, far = w, d
+			end
+		end
+		return best
+	end
+	local function track(w)
+		return function()
+			local root = w:alive() and w:root()
+			if root then
+				return root.Position, root.AssemblyLinearVelocity
+			end
+		end
+	end
+	local function spot(at)
+		return function()
+			return at, ZERO
+		end
+	end
+
+	local function shoot(recs, aim, secs, who, done)
+		local s = { aim = aim, ends = T + secs, who = who, done = done, recs = recs }
+		for _, r in ipairs(recs) do
+			if not r.pos then
+				r.back = r.part.CFrame
+			end
+			r.shot = s
+		end
+		table.insert(shots, s)
+		return s
+	end
+	local function finish(s, how)
+		table.remove(shots, table.find(shots, s))
+		for _, r in ipairs(s.recs) do
+			if r.shot == s then
+				r.shot, r.last = nil, nil
+				r.part.AssemblyLinearVelocity, r.part.AssemblyAngularVelocity = ZERO, ZERO
+			end
+		end
+		if s.done then
+			s.done(how)
+		end
+	end
+	local function pick(from, most)
+		local out, far = {}, {}
+		for _, r in ipairs(active) do
+			if r.solid and not r.shot and not (held and held.r == r) then
+				far[r] = (r.part.Position - from).Magnitude
+				table.insert(out, r)
+			end
+		end
+		table.sort(out, function(a, b)
+			return far[a] < far[b]
+		end)
+		for i = #out, most + 1, -1 do
+			out[i] = nil
+		end
+		return out
+	end
+	local function ahead()
+		local ok, ping = pcall(LP.GetNetworkPing, LP)
+		return math.max((ok and ping or 0) + 0.1 + S.lead / 1000, 0)
+	end
+	local function jitter(n)
+		return V3(math.random() * 2 - 1, math.random() * 2 - 1, math.random() * 2 - 1) * n
+	end
+	local kicked = {}
+	local function hit()
+		local late = ahead()
+		for _, s in ipairs(table.clone(shots)) do
+			local at, v = s.aim()
+			for i = #s.recs, 1, -1 do
+				if known[s.recs[i].part] ~= s.recs[i] or not s.recs[i].own then
+					s.recs[i].shot = nil
+					table.remove(s.recs, i)
+				end
+			end
+			if not at then
+				finish(s, "gone")
+			elseif s.who and v.Magnitude > 250 then
+				finish(s, "flung")
+			elseif T >= s.ends or #s.recs == 0 then
+				finish(s, "over")
+			else
+				for i, r in ipairs(s.recs) do
+					hold(r)
+					local to = at + v * (late * 1.5 * (((i - 1) / #s.recs + T * 5) % 1)) + jitter(i > 3 and 2 or 0.7)
+					local p = r.part
+					p.CFrame = CF(to) * TURN(math.random() * 6, math.random() * 6, 0)
+					r.pos.Position = to
+					p.AssemblyLinearVelocity = V3(math.random() * 2 - 1, 1, math.random() * 2 - 1) * KICK
+					p.AssemblyAngularVelocity = V3(KICK, KICK, KICK)
+					table.insert(kicked, p)
+				end
+			end
+		end
+	end
+	local function calm()
+		for _, p in ipairs(kicked) do
+			p.AssemblyLinearVelocity, p.AssemblyAngularVelocity = ZERO, ZERO
+		end
+		table.clear(kicked)
+	end
+
+	local spin, turn, beat, swirl = 0, 0, 0, 0
+	local SHAPES = {}
+	function SHAPES.orbit(dt)
+		spin += S.speed * dt
+		local i, ring, reach = 1, 0, S.radius
+		while i <= #active do
+			local round, used, thick, j = 2 * PI * reach, 0, 0, i
+			while j <= #active and (j == i or used + active[j].size.Z + GAP <= round) do
+				used += active[j].size.Z + GAP
+				thick = math.max(thick, active[j].size.X)
+				j += 1
+			end
+			local extra, along = math.max(round - used, 0) / (j - i), 0
+			round = math.max(round, used)
+			for k = i, j - 1 do
+				local r = active[k]
+				local wide2 = (r.size.Z + GAP + extra) / 2
+				along += wide2
+				local a = along / round * 2 * PI + spin * (ring % 2 == 0 and 1 or -1)
+				along += wide2
+				r.to = CF(base.Position + V3(math.cos(a) * reach, S.height, math.sin(a) * reach)) * TURN(0, -a, 0)
+			end
+			reach += thick + GAP
+			ring += 1
+			i = j
+		end
+	end
+	function SHAPES.wings(dt)
+		local root = LP.Character and getRoot(LP.Character)
+		local moving = root and root.AssemblyLinearVelocity.Magnitude > 2
+		beat += dt * S.flap * PI * (moving and 2 or 1)
+		local lift, area = 0.3 + math.sin(beat) * 0.45, 0
+		for _, r in ipairs(active) do
+			area += (r.w + GAP) * (r.h + GAP) / 2
+		end
+		local long = math.max(S.span, math.sqrt(area * 1.8))
+		for side = -1, 1, 2 do
+			local out, drop, low, room = 0, 0, 0, long
+			local wing = base * CF(side, 1.5 + area / long * 0.5, 1.2) * TURN(0, side * -0.35, side * lift)
+			for i = side == 1 and 1 or 2, #active, 2 do
+				local r = active[i]
+				if out > 0 and out + r.w > room then
+					out, drop, low, room = 0, drop + low + GAP, 0, room * 0.8
+				end
+				r.to = wing * CF(side * (out + r.w / 2), -drop - r.h / 2, 0) * r.fit
+				out += r.w + GAP
+				low = math.max(low, r.h)
+			end
+		end
+	end
+	function SHAPES.shield(dt)
+		turn += S.shieldspeed * dt
+		local area, n = 0, #active
+		for _, r in ipairs(active) do
+			area += (r.w + GAP) * (r.h + GAP)
+		end
+		local reach = math.max(S.shield, math.sqrt(area * 0.15))
+		for i, r in ipairs(active) do
+			local y = 1 - (i - 0.5) / n * 1.3
+			local flat, a = math.sqrt(math.max(1 - y * y, 0)), i * 2.39996 + turn
+			local dir = V3(math.cos(a) * flat, y, math.sin(a) * flat)
+			local at = base.Position + dir * reach
+			r.to = CFrame.lookAt(at, at + dir) * r.fit
+		end
+	end
+	function SHAPES.fling()
+		local area, widest = 0, 0
+		for _, r in ipairs(active) do
+			area += (r.size.X + GAP) * (r.size.Z + GAP)
+			widest = math.max(widest, r.size.X + GAP, r.size.Z + GAP)
+		end
+		local room = math.max(widest, math.min(math.sqrt(area) * 1.25, 40))
+		local x, y, z, deep, tall = 0, 5, 0, 0, 0
+		for _, r in ipairs(active) do
+			local sx, sy, sz = r.size.X + GAP, r.size.Y + GAP, r.size.Z + GAP
+			if x > 0 and x + sx > room then
+				x, z, deep = 0, z + deep, 0
+			end
+			if z > 0 and z + sz > room then
+				x, y, z, deep, tall = 0, y + tall, 0, 0, 0
+			end
+			r.to = CF(base.Position + V3(x + (sx - room) / 2, y + sy / 2, z + (sz - room) / 2))
+			x += sx
+			deep, tall = math.max(deep, sz), math.max(tall, sy)
+		end
+	end
+	function SHAPES.hole(dt)
+		swirl += dt
+		for i, r in ipairs(active) do
+			local near = 1.5 + math.max(S.hole - 1.5, 0) * math.sqrt((i - 0.5) / #active)
+			if not r.far then
+				local d = r.part.Position - hole
+				r.far, r.angle = math.min(V3(d.X, 0, d.Z).Magnitude, 300), math.atan2(d.Z, d.X)
+			end
+			r.far += (near - r.far) * math.min(dt * 1.5, 1)
+			r.angle += dt * S.holespeed * math.sqrt(S.hole / math.max(near, 1)) * 0.5
+			local at = V3(math.cos(r.angle) * r.far, math.max(r.far - near, 0) * 0.2 + math.cos(r.angle) * r.far * 0.2, math.sin(r.angle) * r.far)
+			r.to = CF(hole + at) * TURN(swirl * 2 + i, swirl * 3 + i, 0)
+		end
+	end
+
+	local BONES = {
+		index = { -0.37, 1, 0.1, 0.85 }, middle = { -0.12, 1, 0.02, 0.95 }, ring = { 0.13, 1, -0.05, 0.87 },
+		pinky = { 0.38, 0.95, -0.15, 0.68 }, thumb = { -0.5, 0.3, 0.85, 0.75 },
+	}
+	local function along(name, s, size)
+		local b = BONES[name]
+		local at = CF(b[1] * size, b[2] * size, 0) * TURN(0, 0, b[3])
+		local bone, left = b[4] * size / 3, s * b[4] * size
+		local bend = TURN(-(0.08 + curl[name] * 1.45), 0, 0)
+		for _ = 1, 3 do
+			at *= bend
+			if left <= bone then
+				break
+			end
+			at *= CF(0, bone, 0)
+			left -= bone
+		end
+		return at * CF(0, math.min(left, bone), 0)
+	end
+	function SHAPES.hand(dt)
+		local n, size = #active, S.size
+		local fisted = fist ~= nil
+		for name, c in pairs(curl) do
+			local want = (fisted or down[name] or pointing and name ~= "index") and 1 or 0
+			if pointing and name == "index" then
+				want = 0
+			end
+			curl[name] = c + (want - c) * math.min(dt * 12, 1)
+		end
+		local middle = base.Position + V3(0, S.above, 0)
+		local dir = base.LookVector
+		if pointing then
+			local at = pointing.w:at()
+			dir = at and at - middle or dir
+		elseif looking then
+			dir = pointer() - middle
+		end
+		if fist then
+			local at = fist.aim()
+			if not at then
+				fist = nil
+			elseif T < fist.t + 0.25 then
+				middle += V3(0, size * 0.6, 0)
+				dir = at - middle
+			else
+				dir = at - middle
+				middle = at
+			end
+		end
+		dir = dir.Magnitude > 0.1 and dir.Unit or base.LookVector
+		local palm = -UP + dir * dir.Y
+		palm = palm.Magnitude > 0.1 and palm.Unit or base.LookVector
+		local wrist = middle - dir * size * 0.5
+		local goal = CFrame.lookAt(wrist, wrist + palm, dir)
+		handAt = handAt and handAt:Lerp(goal, math.min(dt * (fist and 25 or 10), 1)) or goal
+
+		local each = n >= 10 and math.floor(n * 0.12 + 0.5) or 1
+		local flat = n
+		local at = n
+		for _, name in ipairs(FINGERS) do
+			local k = math.min(each, flat - 1)
+			if k > 0 then
+				flat -= k
+				local cols = k > 8 and 2 or 1
+				local rows = math.ceil(k / cols)
+				for i = 0, k - 1 do
+					local r = active[at]
+					at -= 1
+					local side = cols == 2 and (i % 2 - 0.5) * size * 0.12 or 0
+					r.to = handAt * along(name, (math.floor(i / cols) + 0.5) / rows, size) * CF(side, 0, 0) * r.fit
+				end
+			end
+		end
+		local cols = math.ceil(math.sqrt(flat))
+		local rows = math.ceil(flat / math.max(cols, 1))
+		for i = 0, flat - 1 do
+			local row = math.floor(i / cols)
+			local across = row == rows - 1 and flat - row * cols or cols
+			local r = active[i + 1]
+			r.to = handAt * CF(((i % cols + 0.5) / across - 0.5) * size, (row + 0.5) / rows * size, 0) * r.fit
+		end
+
+		if fist and T >= fist.t + 0.4 and not fist.shot then
+			fist.shot = shoot(pick(fist.aim() or middle, 12), fist.aim, 0.7, nil, function()
+				fist = nil
+			end)
+		end
+		if pointing and not pointing.shot and T >= pointing.t + 0.35 then
+			local tip = (handAt * along("index", 1, size)).Position
+			local w = pointing.w
+			pointing.shot = shoot(pick(tip, S.pointers), track(w), 3, w, function(how)
+				if how == "flung" then
+					notify("Part hand", "Flung " .. w.name)
+				end
+				pointing = nil
+			end)
+		end
+	end
+
+	local function carry(dt)
+		local r = held.r
+		if known[r.part] ~= r or not r.own then
+			NI_LOOSE.drop()
+			return
+		end
+		local _, _, ray = pointer(true)
+		drive(r, CF(ray.Origin + ray.Direction * held.far) * held.turn, dt)
+	end
+
+	local function step(dt)
+		dt = math.clamp(dt, 1 / 240, 0.1)
+		T += dt
+		widen(true)
+		local ok, err = coroutine.resume(scan)
+		if not ok then
+			scan = coroutine.create(search)
+			NI_ERROR("parts", err)
+		end
+		local root = LP.Character and getRoot(LP.Character)
+		if root then
+			local _, y = root.CFrame:ToOrientation()
+			base = CF(root.Position) * TURN(0, y, 0)
+		end
+		if dirty then
+			dirty, skipped = false, nil
+			table.sort(list, function(a, b)
+				return a.bulk ~= b.bulk and a.bulk > b.bulk or a.bulk == b.bulk and a.id < b.id
+			end)
+		end
+		table.clear(active)
+		for i = #list, 1, -1 do
+			local r = list[i]
+			if T >= r.next then
+				local p = r.part
+				r.next = T + 0.2 + math.random() * 0.1
+				if p.Anchored or not p:IsDescendantOf(workspace) or p.AssemblyRootPart ~= p then
+					r.back = nil
+					free(r)
+					known[p] = nil
+					table.remove(list, i)
+					skipped = nil
+				else
+					r.own = mine(p)
+				end
+			end
+		end
+		for _, r in ipairs(list) do
+			if r.own and T >= (r.rest or 0) then
+				table.insert(active, r)
+			end
+		end
+		if #active > 0 then
+			told = true
+		elseif not told and T > began + 4 then
+			told = true
+			notify("Parts", #list == 0 and "No loose parts here" or "None of the " .. #list .. " loose parts here follow you yet. Walk up to them")
+		end
+
+		if chase and not chase.shot and #active > 0 then
+			chase.shot = shoot(pick(base.Position, 12), track(chase.w), HUGE, chase.w, function(how)
+				local name = chase.w.name
+				if how == "over" then
+					chase.shot = nil
+					return
+				end
+				chase = nil
+				notify("Part chase", how == "flung" and "Flung " .. name or name .. " died or left")
+			end)
+		end
+		if auraOn then
+			for _, w in ipairs(people()) do
+				cool[w.key] = cool[w.key] or T + 1
+				if T >= cool[w.key] and (w:at() - base.Position).Magnitude <= S.reach then
+					local recs = pick(w:at(), S.each)
+					if #recs > 0 then
+						cool[w.key] = T + 2
+						shoot(recs, track(w), 1.5, w)
+					end
+				end
+			end
+		end
+		if mode and #active > 0 then
+			SHAPES[mode](dt)
+		end
+		for _, r in ipairs(list) do
+			if held and held.r == r then
+				continue
+			elseif r.shot then
+				r.to = nil
+			elseif r.own and mode and r.to then
+				r.back = nil
+				drive(r, r.to * r.mid, dt)
+				r.to = nil
+			else
+				free(r)
+			end
+		end
+		if held then
+			carry(dt)
+		end
+		hit()
+		if not (mode or gunOn or auraOn or chase) then
+			NI_LOOSE.stop()
+		end
+	end
+
+	NI_LOOSE = {}
+	local L = NI_LOOSE
+	local function start()
+		if #conns > 0 then
+			return
+		end
+		scan, began, told = coroutine.create(search), T, false
+		people()
+		conns = { NI_TIE(RunService.Heartbeat:Connect(NI_CC(step))), NI_TIE(RunService.RenderStepped:Connect(NI_CC(calm))) }
+	end
+	function L.stop()
+		mode, gunOn, auraOn, chase, fist, pointing, hole, handAt, clicked = nil, false, false, nil, nil, nil, nil, nil, nil
+		for _, c in ipairs(conns) do
+			c:Disconnect()
+		end
+		conns = {}
+		L.drop()
+		calm()
+		for _, s in ipairs(shots) do
+			s.done = nil
+		end
+		for i = #shots, 1, -1 do
+			finish(shots[i])
+		end
+		for _, r in ipairs(list) do
+			pcall(free, r)
+		end
+		table.clear(list)
+		table.clear(known)
+		table.clear(active)
+		table.clear(cool)
+		widen(false)
+	end
+	function L.on(what)
+		if what == "gun" then
+			return gunOn
+		elseif what == "aura" then
+			return auraOn
+		elseif what == "chase" then
+			return chase ~= nil
+		end
+		return mode == what
+	end
+	function L.set(what, on)
+		if what == "gun" then
+			gunOn = on
+			if not on then
+				L.drop()
+			end
+		elseif what == "aura" then
+			auraOn = on
+		elseif on or mode == what then
+			fist, pointing, handAt = nil, nil, nil
+			looking = what == "hand" and S.aimmode == "Toggle"
+			mode = on and what or nil
+			for _, r in ipairs(list) do
+				r.far, r.last = nil, nil
+			end
+			if what == "hole" and on then
+				hole = pointer() + V3(0, 4, 0)
+			end
+		end
+		if on then
+			start()
+		end
+	end
+	function L.chase(w)
+		if chase and chase.shot then
+			local s = chase.shot
+			s.done = nil
+			finish(s)
+		end
+		chase = w and { w = w } or nil
+		if w then
+			start()
+		end
+	end
+	function L.chasing()
+		return chase and chase.w.name
+	end
+	function L.count()
+		return #list, #active
+	end
+	local WHEEL = randomString()
+	function L.drop(thrown)
+		if not held then
+			return
+		end
+		local r = held.r
+		held = nil
+		pcall(ContextActionService.UnbindAction, ContextActionService, WHEEL)
+		if thrown then
+			local _, _, ray = pointer(true)
+			r.back, r.rest = nil, T + 3
+			free(r)
+			r.part.AssemblyLinearVelocity = ray.Direction * S.power
+		end
+	end
+
+	local function key(name, on, press, let)
+		NI_KEYS.bind(function()
+			return on() and S[name] or "None"
+		end, function(_, waits)
+			if not waits then
+				press()
+			end
+		end, let)
+	end
+	local function hand()
+		return mode == "hand"
+	end
+	key("throw", function() return held ~= nil end, function()
+		L.drop(true)
+	end)
+	key("grab", function() return gunOn end, function()
+		local at, part = pointer(true)
+		local r = part and known[part.AssemblyRootPart]
+		if not r then
+			return
+		elseif not r.own or r.shot then
+			notify("Gravity gun", r.shot and "That one is busy" or "The server still moves that part. Walk up to it and try again")
+			return
+		end
+		r.back = nil
+		held = { r = r, far = (at - workspace.CurrentCamera.CFrame.Position).Magnitude, turn = r.part.CFrame.Rotation }
+		ContextActionService:BindActionAtPriority(WHEEL, function(_, _, input)
+			if held then
+				held.far = math.clamp(held.far * (1 + input.Position.Z * 0.12), 6, 1000)
+			end
+			return Enum.ContextActionResult.Sink
+		end, false, 3000, Enum.UserInputType.MouseWheel)
+	end, function()
+		L.drop()
+	end)
+	key("click", function() return mode == "fling" or mode == "hole" end, function()
+		if held then
+			return
+		elseif mode == "hole" then
+			hole = pointer() + V3(0, 4, 0)
+			return
+		elseif gunOn and S.grab == S.click then
+			local _, part = pointer(true)
+			if part and known[part.AssemblyRootPart] then
+				return
+			end
+		end
+		local recs = pick(base.Position, #active)
+		if #recs == 0 or clicked then
+			return
+		end
+		clicked = shoot(recs, function()
+			local at = pointer()
+			local w = closest(at, 10)
+			if w then
+				return track(w)()
+			end
+			return at, ZERO
+		end, HUGE, nil, function()
+			clicked = nil
+		end)
+		clicked.t = T
+	end, function()
+		if clicked then
+			clicked.ends = math.max(T, clicked.t + 0.6)
+		end
+	end)
+	key("aim", hand, function()
+		looking = S.aimmode == "Hold" or not looking
+	end, function()
+		looking = looking and S.aimmode ~= "Hold"
+	end)
+	key("smash", hand, function()
+		if fist or pointing then
+			return
+		end
+		local at = pointer()
+		local w = closest(at, 14)
+		fist = { t = T, aim = w and track(w) or spot(at) }
+	end)
+	key("point", hand, function()
+		if fist or pointing then
+			return
+		end
+		local w = closest(base.Position, HUGE)
+		if not w then
+			notify("Part hand", "Nobody here to point at")
+			return
+		end
+		pointing = { t = T, w = w }
+	end)
+	for _, name in ipairs(FINGERS) do
+		key(name, hand, function()
+			down[name] = true
+		end, function()
+			down[name] = nil
+		end)
+	end
+	NI_KEYSWITCHES = NI_KEYSWITCHES or {}
+	for _, k in ipairs({ { "Hand looks", "aim", function() return looking end }, { "Hand smash", "smash", function() return fist ~= nil end }, { "Hand point", "point", function() return pointing ~= nil end } }) do
+		table.insert(NI_KEYSWITCHES, { name = k[1], key = function() return hand() and S[k[2]] or "None" end, on = function() return k[3]() == true end })
+	end
+	function L.keys()
+		local out = {}
+		for _, k in ipairs({ { "Click fling and black hole", "click" }, { "Gravity gun, hold", "grab" }, { "Gravity gun, throw", "throw" }, { "Hand looks at the mouse", "aim" }, { "Hand smash", "smash" }, { "Hand point", "point" }, { "Thumb", "thumb" }, { "Index", "index" }, { "Middle", "middle" }, { "Ring", "ring" }, { "Pinky", "pinky" } }) do
+			table.insert(out, k[1] .. "  >  " .. NI_KEYS.word(S[k[2]]))
+		end
+		return out
+	end
+	NI_ONKILL(L.stop)
+
+	local function refresh()
+		local p = NI_MENU and NI_MENU.page("parts")
+		if p and p.shown() then
+			p.sync()
+		end
+	end
+	local function tool(what, name, short, sets)
+		addcmd(name, short, function(args)
+			local given = args[1] == "on"
+			for i, k in ipairs(sets) do
+				local n = tonumber(args[i])
+				if n then
+					S[k], given = math.clamp(n, LIMITS[k][1], LIMITS[k][2]), true
+				end
+			end
+			save()
+			L.set(what, given or not L.on(what))
+			refresh()
+		end)
+		local off = {}
+		for i, s in ipairs(short) do
+			off[i] = "un" .. s
+		end
+		addcmd("un" .. name, off, function()
+			L.set(what, false)
+			refresh()
+		end)
+	end
+	tool("orbit", "partorbit", { "porbit" }, { "radius", "speed", "height" })
+	tool("wings", "partwings", { "pwings" }, { "span", "flap" })
+	tool("shield", "partshield", { "pshield" }, { "shield", "shieldspeed" })
+	tool("fling", "clickfling", { "cfling" }, {})
+	tool("hand", "parthand", { "phand" }, { "size", "above" })
+	tool("hole", "blackhole", {}, { "hole", "holespeed" })
+	tool("gun", "gravitygun", { "gravgun" }, { "power" })
+	tool("aura", "flingaura", {}, { "reach", "each" })
+	addcmd("partchase", { "pchase" }, function(args, speaker)
+		if not args[1] and chase then
+			L.chase(nil)
+			return refresh()
+		end
+		local w, why = NI_WHO(#args > 1 and table.concat(args, " ") or args[1] or "nearest", speaker)
+		if not w then
+			return why
+		elseif w.player == LP then
+			return "That's you"
+		end
+		L.chase(w)
+		refresh()
+	end)
+	addcmd("unpartchase", { "unpchase" }, function()
+		L.chase(nil)
+		refresh()
+	end)
+	addcmd("unparts", { "stopparts" }, function()
+		L.stop()
+		refresh()
+	end)
+
+	local who
+	NI_MENU.add({ id = "parts", title = "Parts", icon = "events", group = "tools", order = 1.5, index = true, build = function(p)
+		local function switch(ui, what, cmd, tip)
+			p:bind(ui:toggle("On", L.on(what), function(v)
+				execCmd(v and cmd .. " on" or "un" .. cmd .. " nonotify")
+				p.sync()
+			end), function()
+				return L.on(what)
+			end):tooltip(tip)
+		end
+		local function slide(ui, label, k, step, tip)
+			local l = LIMITS[k]
+			local h = p:bind(ui:slider(label, l[1], l[2], S[k], function(v)
+				S[k] = v
+				save()
+			end, step), function()
+				return S[k]
+			end, l[3], function(v)
+				S[k] = v
+				save()
+			end)
+			if tip then
+				h:tooltip(tip)
+			end
+		end
+		local function bindKey(ui, label, k, tip)
+			local h = p:bind(ui:key(label, S[k], function(v)
+				S[k] = v
+				save()
+			end, k == "aim" and S.aimmode or nil, k == "aim" and function(m)
+				S.aimmode = m
+				save()
+			end or nil), function()
+				return S[k]
+			end, KEYS[k], function(v)
+				S[k] = v
+				save()
+			end)
+			if tip then
+				h:tooltip(tip)
+			end
+		end
+		p:box("Loose parts", "left", function(ui)
+			local s = ui:stat("Following you", "")
+			local function count()
+				local all, yours = L.count()
+				s:set(#conns > 0 and yours .. " of " .. all or "Nothing is on")
+			end
+			count()
+			p:every(0.5, count)
+			p:bind(ui:toggle("Leave friends alone", S.friends, function(v)
+				S.friends = v
+				save()
+			end), function()
+				return S.friends
+			end, true, function(v)
+				S.friends = v
+				save()
+			end):tooltip("Roblox friends and your whitelist. Chase hits whoever you pick")
+			ui:button("Stop everything", function()
+				execCmd("unparts")
+			end)
+		end)
+		p:box("Orbit", "left", function(ui)
+			switch(ui, "orbit", "partorbit", "Parts circle you. When a ring is full the next one starts outside it")
+			slide(ui, "Radius", "radius", 1)
+			slide(ui, "Speed", "speed", 0.1)
+			slide(ui, "Height", "height", 0.5)
+		end)
+		p:box("Wings", "left", function(ui)
+			switch(ui, "wings", "partwings", "Two wings on your back. They flap faster while you move")
+			slide(ui, "Length", "span", 1)
+			slide(ui, "Flapping", "flap", 0.1)
+		end)
+		p:box("Shield", "left", function(ui)
+			switch(ui, "shield", "partshield", "A ball of parts round you. It grows when they don't fit")
+			slide(ui, "Radius", "shield", 1)
+			slide(ui, "Speed", "shieldspeed", 0.1)
+		end)
+		p:box("Black hole", "left", function(ui)
+			switch(ui, "hole", "blackhole", "Pulls every part in where you point. Click to move it")
+			slide(ui, "Radius", "hole", 1)
+			slide(ui, "Speed", "holespeed", 0.5)
+		end)
+		p:box("Fling aura", "left", function(ui)
+			switch(ui, "aura", "flingaura", "Flings anyone who comes this close")
+			slide(ui, "Range", "reach", 1)
+			slide(ui, "Parts each", "each", 1)
+		end)
+		p:box("Click fling", "right", function(ui)
+			switch(ui, "fling", "clickfling", "Parts wait above you. Click and they all go there, then come back")
+			bindKey(ui, "Send them", "click", "Hold it and they stay at your mouse. Near someone they go for that player. It also moves the black hole")
+		end)
+		p:box("Chase a player", "right", function(ui)
+			p:bind(ui:player("Who", who, function(v)
+				who = v ~= "None" and v or nil
+				if chase then
+					execCmd(who and "partchase " .. who or "unpartchase")
+				end
+			end), function()
+				return who or "None"
+			end)
+			p:bind(ui:toggle("On", chase ~= nil, function(v)
+				execCmd(v and "partchase " .. (who or "nearest") or "unpartchase nonotify")
+				p.sync()
+			end), function()
+				return chase ~= nil
+			end):tooltip("Parts stay on them until they're flung, then come back. With nobody picked: the nearest")
+			slide(ui, "Extra lead (ms)", "lead", 10, "Your ping is counted already. More when parts land behind them, less when they land in front. All flings use it")
+		end)
+		p:box("Hand", "right", function(ui)
+			switch(ui, "hand", "parthand", "A giant hand above you. It needs about 20 parts to look like one")
+			slide(ui, "Size", "size", 1)
+			slide(ui, "Height", "above", 1)
+			slide(ui, "Parts it points with", "pointers", 1)
+			bindKey(ui, "Look at the mouse", "aim", "The hand turns to where your mouse is")
+			bindKey(ui, "Smash", "smash", "A fist comes down on whoever is at your mouse")
+			bindKey(ui, "Point", "point", "Points at the nearest player and flings them")
+			for _, name in ipairs({ "thumb", "index", "middle", "ring", "pinky" }) do
+				bindKey(ui, name:sub(1, 1):upper() .. name:sub(2), name, "Hold to bend it")
+			end
+		end)
+		p:box("Gravity gun", "right", function(ui)
+			switch(ui, "gun", "gravitygun", "Point at a loose part and hold to carry it. The wheel changes how far")
+			bindKey(ui, "Hold", "grab")
+			bindKey(ui, "Throw", "throw", "While you hold one")
+			slide(ui, "Throw power", "power", 10)
+		end)
+	end })
 end)()
 NI_STAGE("nil/macrolang")
 ;(function()
@@ -44261,6 +45353,15 @@ do
 		{ name = "Orbit", off = "unorbit", on = { "orbit" }, offs = { "unorbit" }, body = true },
 		{ name = "Fling", off = "unfling", state = function() return flinging end },
 		{ name = "Walk fling", off = "unwalkfling", state = function() return walkflinging end },
+		{ name = "Part orbit", off = "unpartorbit", state = function() return NI_LOOSE and NI_LOOSE.on("orbit") end },
+		{ name = "Part wings", off = "unpartwings", state = function() return NI_LOOSE and NI_LOOSE.on("wings") end },
+		{ name = "Part shield", off = "unpartshield", state = function() return NI_LOOSE and NI_LOOSE.on("shield") end },
+		{ name = "Click fling", off = "unclickfling", state = function() return NI_LOOSE and NI_LOOSE.on("fling") end },
+		{ name = "Part hand", off = "unparthand", state = function() return NI_LOOSE and NI_LOOSE.on("hand") end },
+		{ name = "Black hole", off = "unblackhole", state = function() return NI_LOOSE and NI_LOOSE.on("hole") end },
+		{ name = "Gravity gun", off = "ungravitygun", state = function() return NI_LOOSE and NI_LOOSE.on("gun") end },
+		{ name = "Part chase", off = "unpartchase", state = function() return NI_LOOSE and NI_LOOSE.on("chase") end, value = function() return NI_LOOSE.chasing() end },
+		{ name = "Fling aura", off = "unflingaura", state = function() return NI_LOOSE and NI_LOOSE.on("aura") end },
 		{ name = "Anti fling", off = "unantifling", on = { "antifling" }, offs = { "unantifling" } },
 		{ name = "Auto click", off = "unautoclick", state = function() return NI_PRESSING("autoclick") end, on = { "autoclick" }, offs = { "unautoclick" } },
 		{ name = "Auto key press", off = "unautokeypress", state = function() return NI_PRESSING("autokeypress") end },
@@ -44664,7 +45765,7 @@ end
 NI_STAGE("nil/ui")
 if not NI_SKIPSTAGE("nil/ui") then
 do
-	NI_VERSION = "0.25.3"
+	NI_VERSION = "0.26.0"
 	local LP = Players.LocalPlayer
 	local INT_MAX = 2147483647
 	local function save()
@@ -49037,6 +50138,9 @@ NI_ISSTAFF = nil
 		if NI_MACRO then
 			table.insert(out, { "Macros", NI_MACRO.keys() })
 		end
+		if NI_LOOSE then
+			table.insert(out, { "Parts", NI_LOOSE.keys() })
+		end
 		local nil_ = { "Panic  >  " .. keyName(NI_SAVE.panicKey or "End") }
 		if type(prefix) == "string" then
 			table.insert(nil_, "Command bar  >  " .. prefix)
@@ -49338,6 +50442,7 @@ NI_STAGE("nil/home")
 do
 	local started = os.clock()
 	local CHANGES = {
+		"A Parts page: loose parts orbit you, make wings or a giant hand, and fling people.",
 		"Walking gets to far places on maps that load as you go, and knows which doors your team can walk through.",
 		"It does obby towers: round kill bricks and lasers, over platforms that move or vanish, and up trusses and ladders.",
 		"walkto a player cuts them off, walkavoid keeps away from someone, and it steps aside for rockets.",
@@ -57671,6 +58776,7 @@ do
 		{ "NI_LOGTAB", function() return NI_LOGTAB end, function(v) NI_LOGTAB = v end },
 		{ "NI_LOGTOUCH", function() return NI_LOGTOUCH end, function(v) NI_LOGTOUCH = v end },
 		{ "NI_LOOPGOTO", function() return NI_LOOPGOTO end, function(v) NI_LOOPGOTO = v end },
+		{ "NI_LOOSE", function() return NI_LOOSE end, function(v) NI_LOOSE = v end },
 		{ "NI_MACRO", function() return NI_MACRO end, function(v) NI_MACRO = v end },
 		{ "NI_MACROEDIT", function() return NI_MACROEDIT end, function(v) NI_MACROEDIT = v end },
 		{ "NI_MACROKEYS", function() return NI_MACROKEYS end, function(v) NI_MACROKEYS = v end },
